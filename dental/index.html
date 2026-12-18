@@ -96,7 +96,8 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 @media (min-width:960px){
   .hero{padding-block:var(--s7) var(--s6)}
   .hero-grid{grid-template-columns:1.1fr .9fr;gap:var(--s7);align-items:center}
-  h1{font-size:clamp(2.75rem,4.6vw,4.75rem)}
+  h1{font-size:clamp(2.75rem,4.1vw,3.75rem)}
+  h1 .nb{white-space:nowrap}
   .card-head p{display:none}
   .fact{font-size:1.0625rem;margin-top:var(--s3)}
 }
@@ -287,7 +288,7 @@ footer a{color:var(--white)}
 <div class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1>Odontología en Nueva&nbsp;Córdoba, también los&nbsp;sábados.</h1>
+      <h1>Odontología en Nueva&nbsp;Córdoba, <span class="nb">también los&nbsp;sábados.</span></h1>
       <p class="fact">OSDE, APROSS y 7 obras sociales más</p>
       <p class="docs"><span class="faces" aria-hidden="true"><img src="img/dra-lucia.jpg" width="40" height="40" alt="" class="f1"><img src="img/dr-martin.jpg" width="40" height="40" alt="" class="f2"></span>Te atienden siempre Lucía y Martín.</p>
     </div>
