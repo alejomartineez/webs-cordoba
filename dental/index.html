@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calicanto Odontología · Dentistas en Nueva Córdoba</title>
+<meta name="description" content="Consultorio odontológico en Nueva Córdoba. Limpieza, arreglos, blanqueamiento y ortodoncia. Elegí tratamiento, día y hora y pedí tu turno por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Calicanto Odontología · Dentistas en Nueva Córdoba">
+<meta property="og:description" content="Elegí tratamiento, día y hora y pedí tu turno por WhatsApp. Lunes a sábado en Nueva Córdoba.">
+<meta property="og:image" content="img/primera-visita.jpg">
+<meta name="theme-color" content="#8EE6CF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238EE6CF'/%3E%3Cpath d='M10 8c-3 0-4 3-3 7 1 3 1 9 3 9s2-5 6-5 4 5 6 5 2-6 3-9c1-4 0-7-3-7-2 0-3 1-6 1s-4-1-6-1z' fill='none' stroke='%230B3D45' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mint:#8EE6CF;
+  --mint-deep:#4FD1B0;
+  --mint-pale:#C9F3E6;
+  --ink:#0B3D45;
+  --ink-2:#2A5E64;
+  --enamel:#FBFAF5;
+  --coral:#D4372C;
+  --coral-hover:#B92C22;
+  --wa:#D9FDD3;
+  --shadow:0 18px 40px -18px rgba(11,61,69,.45), 0 4px 10px -4px rgba(11,61,69,.18);
+  --shadow-sm:0 6px 16px -8px rgba(11,61,69,.35);
+  --r:18px;
+  --display:"Gabarito", "Hanken Grotesk", sans-serif;
+  --body:"Hanken Grotesk", sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--mint);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--mint);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;caret-color:var(--coral)}
+::selection{background:var(--ink);color:var(--mint)}
+::-webkit-scrollbar{width:12px}
+::-webkit-scrollbar-track{background:var(--mint)}
+::-webkit-scrollbar-thumb{background:var(--ink);border-radius:8px;border:3px solid var(--mint)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.on-ink :focus-visible{outline-color:var(--mint)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.02;letter-spacing:-.03em;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+.num{font-variant-numeric:tabular-nums}
+svg.i{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* demo strip */
+.demo{position:sticky;top:0;z-index:100;background:var(--ink);color:var(--mint);font-size:.8125rem;text-align:center;padding:.35rem 1rem;letter-spacing:.01em}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.6rem}
+.brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em;min-height:44px}
+.brand svg{width:30px;height:30px}
+.brand small{font-family:var(--body);font-weight:500;font-size:.8rem;letter-spacing:0;color:var(--ink-2);display:block;line-height:1.1}
+.brand span{line-height:1}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:.55rem .9rem;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+@media (hover:hover){.nav a:hover{background:rgba(11,61,69,.08)}}
+.nav .navlink{display:none}
+.nav .ghost{border:2px solid var(--ink);gap:.4rem}
+@media (hover:hover){.nav .ghost:hover{background:var(--ink);color:var(--mint)}}
+@media (min-width:860px){.nav .navlink{display:inline-flex}}
+
+/* hero */
+.hero{padding-block:.25rem 1.25rem}
+.hero-grid{display:grid;gap:1rem}
+.hero h1{font-size:clamp(2.3rem,7.4vw,6rem);font-weight:900;letter-spacing:-.04em;line-height:.95}
+.hero .lede{font-size:1rem;color:var(--ink-2);max-width:36ch;margin-top:.6rem;line-height:1.45}
+.facts{display:none;list-style:none;padding:0;margin:2.25rem 0 0;gap:.85rem;font-weight:600}
+.facts li{display:flex;gap:.6rem;align-items:center}
+@media (min-width:960px){
+  .hero{padding-block:2.5rem 6rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+  .hero .lede{font-size:1.25rem;margin-top:1.5rem}
+  .facts{display:grid}
+}
+
+/* appointment card */
+.card{position:relative;background:var(--enamel);border-radius:var(--r);box-shadow:var(--shadow);padding:.9rem 1rem 1rem;scroll-margin-top:2.5rem;outline:none}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;border-bottom:2px solid var(--ink);padding-bottom:.45rem}
+.card-head h2{font-size:1.5rem;letter-spacing:-.02em}
+.card-head p{font-size:.72rem;color:var(--ink-2);text-align:right;line-height:1.25}
+fieldset{border:0;margin:0;padding:.55rem 0 .1rem;min-width:0}
+legend{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);padding:0;margin-bottom:.35rem;float:left;width:100%;display:flex;gap:.5rem}
+legend + *{clear:both}
+legend .picked{text-transform:none;letter-spacing:0;font-weight:600;color:var(--ink);margin-left:auto}
+.opts{display:flex;flex-wrap:wrap;gap:.35rem}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;pointer-events:none}
+.opt label{display:flex;align-items:center;justify-content:center;min-height:44px;padding:.4rem .75rem;border-radius:12px;border:1.5px solid rgba(11,61,69,.28);background:#fff;font-weight:600;font-size:.94rem;cursor:pointer;user-select:none;transition:background-color .18s, border-color .18s, color .18s}
+@media (hover:hover){.opt label:hover{border-color:var(--ink);background:var(--mint-pale)}}
+.opt input:checked + label{background:var(--ink);border-color:var(--ink);color:var(--enamel);animation:press .35s var(--ease)}
+.opt input:focus-visible + label{outline:3px solid var(--ink);outline-offset:2px}
+.opt input:disabled + label{cursor:not-allowed;background:repeating-linear-gradient(-45deg,transparent 0 5px,rgba(11,61,69,.08) 5px 6px);border-style:dashed;border-color:rgba(11,61,69,.25);color:rgba(11,61,69,.6);text-decoration:line-through;text-decoration-thickness:1.5px}
+@keyframes press{0%{transform:scale(.93)}100%{transform:scale(1)}}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:.3rem}
+.days .opt label{flex-direction:column;padding:.3rem .1rem;line-height:1.05;min-height:54px}
+.days .opt label b{font-family:var(--display);font-size:1.25rem;font-weight:800}
+.days .opt label span{font-size:.7rem;font-weight:600}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem}
+.times .opt label{padding:.4rem .1rem;font-variant-numeric:tabular-nums}
+.perf{position:relative;height:0;border-top:2px dashed rgba(11,61,69,.3);margin:.85rem -1rem .8rem}
+.perf::before,.perf::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--mint)}
+.perf::before{left:-11px}.perf::after{right:-11px}
+.cta{display:flex;width:100%;align-items:center;justify-content:center;gap:.6rem;min-height:54px;border:0;border-radius:14px;background:var(--coral);color:#fff;font:700 1.08rem/1.1 var(--body);cursor:pointer;box-shadow:0 8px 16px -8px rgba(11,61,69,.45);transition:background-color .2s, transform .2s var(--ease), box-shadow .2s}
+@media (hover:hover){.cta:hover{background:var(--coral-hover);transform:translateY(-1px);box-shadow:0 12px 22px -10px rgba(11,61,69,.5)}}
+.cta:active{transform:translateY(1px)}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.cta svg{width:1.35em;height:1.35em}
+.err{color:var(--coral-hover);font-weight:700;font-size:.92rem;margin-top:.55rem;display:none}
+.err.show{display:block}
+.reply{margin-top:1rem;display:none}
+.reply.show{display:block}
+.chat{background:#EFE7DC;border-radius:14px;padding:.9rem .9rem .8rem .8rem;background-image:radial-gradient(rgba(11,61,69,.07) 1px,transparent 1px);background-size:12px 12px}
+.bubble{position:relative;margin-left:auto;max-width:92%;background:var(--wa);color:#10302f;border-radius:12px 0 12px 12px;padding:.55rem .7rem .4rem;font-size:.97rem;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+.bubble::after{content:"";position:absolute;top:0;right:-8px;border-left:9px solid var(--wa);border-bottom:10px solid transparent}
+.bubble .meta{display:flex;justify-content:flex-end;align-items:center;gap:.25rem;font-size:.7rem;color:#4a6b66;margin-top:.15rem}
+.bubble .meta svg{width:16px;height:16px;stroke:#3497d8;stroke-width:1.8;fill:none}
+.reply .note{font-size:.86rem;color:var(--ink-2);margin-top:.6rem;display:flex;gap:.45rem;align-items:flex-start}
+.reply .note svg{margin-top:.1em}
+.reply.show .bubble{animation:pop .7s var(--ease) both}
+@keyframes pop{from{clip-path:inset(0 0 100% 35% round 12px);transform:translateY(10px);filter:blur(3px)}to{clip-path:inset(0 0 0 0 round 12px);transform:none;filter:none}}
+@media (min-width:420px){.card{padding:1.1rem 1.3rem 1.3rem}.perf{margin-inline:-1.3rem}}
+@media (min-width:960px){
+  .card{padding:1.6rem 1.75rem 1.75rem;transform:rotate(-.8deg);transition:transform .6s var(--ease)}
+  .card:focus-within,.card:hover{transform:none}
+  .card-head h2{font-size:2rem}
+  .card-head p{font-size:.8rem}
+  .perf{margin:1.3rem -1.75rem 1.2rem}
+  fieldset{padding-top:.9rem}
+  .days .opt label{min-height:62px}
+}
+
+/* generic section */
+section{padding-block:4.5rem;scroll-margin-top:2rem}
+@media (min-width:960px){section{padding-block:7rem}}
+.h2{font-size:clamp(2.1rem,5.2vw,4.25rem);font-weight:900;letter-spacing:-.035em}
+.intro{max-width:60ch;color:var(--ink-2);margin-top:1rem;font-size:1.08rem}
+.text-cta{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.5rem;font-weight:700;min-height:44px}
+
+/* price list */
+.prices{padding-top:1rem}
+.prices .sheet{background:var(--enamel);border-radius:var(--r);box-shadow:var(--shadow);padding:.5rem 1.25rem}
+.prices-grid{display:grid;gap:2rem}
+@media (min-width:960px){.prices{padding-top:2rem}.prices-grid{grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:start}.prices .side{position:sticky;top:2rem}.prices .sheet{padding:1.25rem 3rem}}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;padding:1.05rem 0;border-bottom:1.5px dotted rgba(11,61,69,.4)}
+.plist li:last-child{border-bottom:0}
+.plist h3{font-family:var(--body);font-weight:700;font-size:1.1rem;letter-spacing:0;line-height:1.3}
+.plist p{grid-column:1/-1;color:var(--ink-2);font-size:.95rem;max-width:50ch}
+.plist .price{grid-row:1;grid-column:2;font-family:var(--display);font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;line-height:1.1}
+.plist .price small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;color:var(--ink-2)}
+.pay{margin-top:1.25rem;font-size:.98rem;color:var(--ink-2);max-width:42ch}
+
+/* team */
+.team{background:var(--enamel)}
+.team-grid{display:grid;gap:3rem;margin-top:2.5rem}
+.doc figure{margin:0}
+.doc img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--shadow-sm)}
+.doc h3{font-size:1.75rem;margin-top:1.1rem}
+.doc .role{font-weight:600;margin-top:.35rem}
+.doc .bio{color:var(--ink-2);margin-top:.6rem;max-width:44ch}
+@media (min-width:760px){.team-grid{grid-template-columns:1fr 1fr;gap:3rem}.doc:nth-child(2){margin-top:6rem}}
+@media (min-width:1100px){.team-grid{gap:6rem;padding-inline:4rem}}
+
+/* first visit */
+.visit-grid{display:grid;gap:2.5rem}
+.visit img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.steps{list-style:none;margin:2rem 0 0;padding:0}
+.steps li{display:grid;grid-template-columns:4.6rem 1fr;gap:1rem;padding:1.1rem 0;border-top:2px solid var(--ink)}
+.steps .t{font-family:var(--display);font-weight:800;font-size:1.05rem;line-height:1.3}
+.steps h3{font-family:var(--body);font-size:1.1rem;font-weight:700;letter-spacing:0;line-height:1.3}
+.steps p{color:var(--ink-2);margin-top:.2rem}
+@media (min-width:960px){.visit-grid{grid-template-columns:1fr 1fr;gap:5rem;align-items:center}}
+
+/* testimonials */
+.voices{background:var(--mint-deep)}
+.voices-grid{display:grid;gap:2.5rem;margin-top:2.5rem}
+.quote{margin:0}
+.quote blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.32;letter-spacing:-.015em}
+.quote figcaption{margin-top:.8rem;font-weight:700}
+.quote figcaption span{font-weight:500}
+.voices .photo{margin:0}
+.voices .photo img{border-radius:var(--r);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%;max-width:420px}
+@media (min-width:960px){
+  .voices-grid{grid-template-columns:5fr 4fr 4fr;gap:3rem 4rem;align-items:start}
+  .voices .photo{grid-row:1/3}
+  .quote.q1{grid-column:2/4}
+  .quote.q1 blockquote{font-size:2.4rem;line-height:1.3}
+}
+
+/* coverage */
+.cover-grid{display:grid;gap:1.5rem}
+.cover .list{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.6rem);line-height:1.25;letter-spacing:-.02em}
+.cover .list span{white-space:nowrap}
+.cover .list i{font-style:normal;color:var(--ink-2);font-weight:600;padding-inline:.25em}
+.cover .small{color:var(--ink-2);max-width:52ch;margin-top:1.25rem}
+@media (min-width:960px){.cover-grid{grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:start}}
+
+/* location */
+.loc{background:var(--ink);color:var(--enamel)}
+.loc .h2{color:var(--mint)}
+.loc-grid{display:grid;gap:2.5rem;margin-top:2.5rem}
+.addr{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4vw,3rem);line-height:1.05;letter-spacing:-.025em}
+.addr small{display:block;font-family:var(--body);font-weight:500;font-size:1rem;letter-spacing:0;color:var(--mint-pale);margin-top:.7rem;line-height:1.5}
+.hours{margin:2rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.7rem 1.5rem;font-variant-numeric:tabular-nums}
+.hours dt{font-weight:700}
+.hours dd{margin:0;color:var(--mint-pale)}
+.map{border-radius:var(--r);overflow:hidden;background:#0E4952;margin-top:2rem}
+.map svg{display:block;width:100%;height:auto}
+.loc .shot{margin:0}
+.loc .shot img{border-radius:var(--r);width:100%;aspect-ratio:3/2;object-fit:cover}
+.loc .shot figcaption{font-size:.9rem;color:var(--mint-pale);margin-top:.6rem}
+.loc a{color:var(--mint)}
+.loc-side{display:grid;gap:1.5rem}
+@media (min-width:960px){.loc-grid{grid-template-columns:1fr 1fr;gap:4rem}.loc .shot{display:flex;flex-direction:column;height:100%}.loc .shot img{flex:1 1 0;aspect-ratio:auto;min-height:320px;height:0}}
+
+/* faq */
+.faq-grid{display:grid;gap:2rem}
+.faq details{border-top:2px solid var(--ink)}
+.faq details:last-child{border-bottom:2px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;font-weight:700;font-size:1.15rem;min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{transition:transform .35s var(--ease);width:1.4em;height:1.4em}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding:0 0 1.25rem;color:var(--ink-2);max-width:62ch}
+@media (min-width:960px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:5rem}}
+
+/* closing */
+.close{background:var(--enamel);text-align:center}
+.close .h2{max-width:15ch;margin-inline:auto}
+.close p{margin:1.2rem auto 0;max-width:46ch;color:var(--ink-2);font-size:1.1rem}
+.close .cta{width:auto;display:inline-flex;padding-inline:1.75rem;margin-top:2rem;text-decoration:none}
+footer{background:var(--ink);color:var(--mint-pale);font-size:.9rem;padding-block:2.5rem}
+footer .wrap{display:grid;gap:.6rem}
+footer strong{color:var(--enamel)}
+footer a{color:var(--mint)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo" role="note">Sitio de demostración · negocio ficticio</div>
+
+<header class="wrap top">
+  <a class="brand" href="#" aria-label="Calicanto Odontología, inicio">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 7c-3.2 0-4.6 3.2-3.5 7.4.9 3.4 1.2 10.6 3.6 10.6 2.2 0 2.2-5.6 5.9-5.6s3.7 5.6 5.9 5.6c2.4 0 2.7-7.2 3.6-10.6C26.6 10.2 25.2 7 22 7c-2.2 0-3.3 1.2-6 1.2S12.2 7 10 7z" fill="none" stroke="#0B3D45" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span>Calicanto<small>Odontología</small></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a class="navlink" href="#precios">Precios</a>
+    <a class="navlink" href="#equipo">Equipo</a>
+    <a class="navlink" href="#como-llegar">Cómo llegar</a>
+    <a class="ghost" href="#turno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Turnos</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Tu dentista en Nueva&nbsp;Córdoba.</h1>
+      <p class="lede">Elegí tratamiento, día y hora acá mismo y pedinos el turno por WhatsApp. Te respondemos en el día.</p>
+      <ul class="facts">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Obispo Trejo al 1100</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Lunes a viernes de 9 a 20 · sábados de 9 a 13</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>OSDE, Swiss Medical, APROSS y más</li>
+      </ul>
+    </div>
+
+    <form class="card" id="turno" tabindex="-1" aria-labelledby="turno-t" novalidate>
+      <div class="card-head">
+        <h2 id="turno-t">Tu turno</h2>
+        <p>Calicanto Odontología<br>Obispo Trejo al 1100</p>
+      </div>
+      <fieldset>
+        <legend>Tratamiento</legend>
+        <div class="opts" id="trat"><div class="opt"><input type="radio" name="trat" id="trat-Consulta" value="Consulta" checked><label for="trat-Consulta">Consulta</label></div><div class="opt"><input type="radio" name="trat" id="trat-Limpieza" value="Limpieza"><label for="trat-Limpieza">Limpieza</label></div><div class="opt"><input type="radio" name="trat" id="trat-Arreglodecaries" value="Arreglo de caries"><label for="trat-Arreglodecaries">Arreglo de caries</label></div><div class="opt"><input type="radio" name="trat" id="trat-Blanqueamiento" value="Blanqueamiento"><label for="trat-Blanqueamiento">Blanqueamiento</label></div><div class="opt"><input type="radio" name="trat" id="trat-Ortodoncia" value="Ortodoncia"><label for="trat-Ortodoncia">Ortodoncia</label></div><div class="opt"><input type="radio" name="trat" id="trat-Urgencia" value="Urgencia"><label for="trat-Urgencia">Urgencia</label></div></div>
+      </fieldset>
+      <fieldset>
+        <legend>Día <span class="picked" id="day-picked" aria-hidden="true"></span></legend>
+        <div class="days" id="days"><div class="opt"><input type="radio" name="dia" id="dia-d0" value="d0" checked><label for="dia-d0" aria-label="lunes"><span>&nbsp;</span><b>Lun</b><span>&nbsp;</span></label></div><div class="opt"><input type="radio" name="dia" id="dia-d1" value="d1"><label for="dia-d1" aria-label="martes"><span>&nbsp;</span><b>Mar</b><span>&nbsp;</span></label></div><div class="opt"><input type="radio" name="dia" id="dia-d2" value="d2"><label for="dia-d2" aria-label="miércoles"><span>&nbsp;</span><b>Mié</b><span>&nbsp;</span></label></div><div class="opt"><input type="radio" name="dia" id="dia-d3" value="d3"><label for="dia-d3" aria-label="jueves"><span>&nbsp;</span><b>Jue</b><span>&nbsp;</span></label></div><div class="opt"><input type="radio" name="dia" id="dia-d4" value="d4"><label for="dia-d4" aria-label="viernes"><span>&nbsp;</span><b>Vie</b><span>&nbsp;</span></label></div><div class="opt"><input type="radio" name="dia" id="dia-d5" value="d5"><label for="dia-d5" aria-label="sábado"><span>&nbsp;</span><b>Sáb</b><span>&nbsp;</span></label></div></div>
+      </fieldset>
+      <fieldset>
+        <legend>Hora <span class="picked" id="time-hint" aria-hidden="true"></span></legend>
+        <div class="times" id="times"><div class="opt"><input type="radio" name="hora" id="hora-900" value="9:00"><label for="hora-900">9:00</label></div><div class="opt"><input type="radio" name="hora" id="hora-1000" value="10:00" disabled><label for="hora-1000" aria-label="10:00, ocupado">10:00</label></div><div class="opt"><input type="radio" name="hora" id="hora-1130" value="11:30"><label for="hora-1130">11:30</label></div><div class="opt"><input type="radio" name="hora" id="hora-1300" value="13:00"><label for="hora-1300">13:00</label></div><div class="opt"><input type="radio" name="hora" id="hora-1530" value="15:30" disabled><label for="hora-1530" aria-label="15:30, ocupado">15:30</label></div><div class="opt"><input type="radio" name="hora" id="hora-1700" value="17:00"><label for="hora-1700">17:00</label></div><div class="opt"><input type="radio" name="hora" id="hora-1830" value="18:30"><label for="hora-1830">18:30</label></div><div class="opt"><input type="radio" name="hora" id="hora-1915" value="19:15"><label for="hora-1915">19:15</label></div></div>
+      </fieldset>
+      <div class="perf" aria-hidden="true"></div>
+      <button class="cta" type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.6 18.6z"/><path d="M9.2 9.3c.3 2.4 2.6 4.6 5.3 5.4"/></svg>
+        Pedir turno por WhatsApp
+      </button>
+      <p class="err" id="err" role="alert"></p>
+      <div class="reply" id="reply" aria-live="polite">
+        <div class="chat">
+          <div class="bubble"><span id="msg"></span>
+            <span class="meta"><span id="msg-time" class="num"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12.5l4 4L14 9M10.5 16.5L18 9"/></svg></span>
+          </div>
+        </div>
+        <p class="note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg>En tu sitio, este botón abre WhatsApp con este mensaje ya escrito.</p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<section class="prices" id="precios" aria-labelledby="precios-t">
+  <div class="wrap prices-grid">
+    <div class="side">
+      <h2 class="h2" id="precios-t">Lo que hacemos y cuánto sale.</h2>
+      <p class="intro">Precios particulares de diciembre de 2026. Con obra social o prepaga, la consulta y la limpieza suelen estar cubiertas.</p>
+      <p class="pay">Efectivo, transferencia, débito y hasta 3 cuotas sin interés en tratamientos desde $150.000.</p>
+      <a class="text-cta" href="#turno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Elegir turno</a>
+    </div>
+    <div class="sheet">
+      <ul class="plist">
+        <li><h3>Consulta y diagnóstico</h3><span class="price">$38.000</span><p>Revisión completa, fotos intraorales y plan de tratamiento por escrito.</p></li>
+        <li><h3>Limpieza con flúor</h3><span class="price">$65.000</span><p>Sacamos sarro y manchas, pulimos y aplicamos flúor. Unos 40 minutos.</p></li>
+        <li><h3>Arreglo de caries</h3><span class="price"><small>desde</small>$72.000</span><p>Resina del color de tu diente, en una sola sesión.</p></li>
+        <li><h3>Urgencia en el día</h3><span class="price">$45.000</span><p>Dolor, golpe o un arreglo que se salió. Te atendemos ese mismo día.</p></li>
+        <li><h3>Extracción simple</h3><span class="price"><small>desde</small>$60.000</span><p>Con anestesia local y control a la semana incluido.</p></li>
+        <li><h3>Blanqueamiento en consultorio</h3><span class="price"><small>desde</small>$185.000</span><p>Una sesión de una hora y un kit para mantenerlo en casa.</p></li>
+        <li><h3>Placa de relajación</h3><span class="price">$160.000</span><p>Para quien aprieta los dientes de noche. Hecha a medida en una semana.</p></li>
+        <li><h3>Ortodoncia con brackets</h3><span class="price"><small>colocación desde</small>$780.000</span><p>La primera consulta de ortodoncia sale $40.000 y se descuenta si empezás el tratamiento.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="equipo" aria-labelledby="equipo-t">
+  <div class="wrap">
+    <h2 class="h2" id="equipo-t">Te atienden ellos dos. Siempre los mismos.</h2>
+    <p class="intro">Sin rotación de profesionales: quien te ve en la primera consulta es quien termina el tratamiento.</p>
+    <div class="team-grid">
+      <article class="doc">
+        <figure><img src="img/dra-lucia.jpg" width="800" height="1000" loading="lazy" alt="La doctora Lucía Ferreyra, sonriente, le muestra un modelo de dientes a una paciente"></figure>
+        <h3>Dra. Lucía Ferreyra</h3>
+        <p class="role">Odontología general y estética</p>
+        <p class="bio">Egresada de la UNC. Hace limpiezas, arreglos y blanqueamientos, y es la que recibe a los pacientes que vienen con miedo: explica cada paso antes de hacerlo.</p>
+      </article>
+      <article class="doc">
+        <figure><img src="img/dr-martin.jpg" width="800" height="1000" loading="lazy" alt="El doctor Martín Bustos, junto al sillón, sostiene un modelo dental"></figure>
+        <h3>Dr. Martín Bustos</h3>
+        <p class="role">Ortodoncia y rehabilitación</p>
+        <p class="bio">Especialista en ortodoncia. Atiende brackets, placas y prótesis, y es quien cubre las urgencias de los sábados.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="visit" aria-labelledby="visita-t">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 class="h2" id="visita-t">Cómo es la primera vez.</h2>
+      <ol class="steps">
+        <li><span class="t num">10 min</span><div><h3>Charlamos sentados, no acostados</h3><p>Nos contás qué te molesta y qué te preocupa. Si venís con miedo, decilo: vamos a otro ritmo.</p></div></li>
+        <li><span class="t num">15 min</span><div><h3>Revisión y fotos</h3><p>Miramos todo con cámara intraoral y te mostramos las fotos en pantalla.</p></div></li>
+        <li><span class="t num">10 min</span><div><h3>Plan y presupuesto por escrito</h3><p>Qué conviene hacer primero, cuántas sesiones y cuánto cuesta. Sin sorpresas después.</p></div></li>
+      </ol>
+      <a class="text-cta" href="#turno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Pedir la primera consulta</a>
+    </div>
+    <img src="img/primera-visita.jpg" width="1400" height="1050" loading="lazy" alt="Un odontólogo conversa con una paciente sentada en el sillón; los dos se ríen">
+  </div>
+</section>
+
+<section class="voices" aria-labelledby="voces-t">
+  <div class="wrap">
+    <h2 class="h2" id="voces-t">Lo que dicen los pacientes.</h2>
+    <div class="voices-grid">
+      <figure class="photo"><img src="img/sonrisa.jpg" width="800" height="1000" loading="lazy" alt="Una paciente se mira sonriendo en un espejo de mano"></figure>
+      <figure class="quote q1">
+        <blockquote><p>“Le tenía pánico al dentista desde chica. Lucía me explicó cada cosa antes de hacerla y por primera vez no la pasé mal.”</p></blockquote>
+        <figcaption>Carla <span>· Güemes</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote><p>“Se me partió un diente un sábado. Escribí a las 9 y a las 11 ya estaba arreglado.”</p></blockquote>
+        <figcaption>Joaquín <span>· Alta Córdoba</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote><p>“El presupuesto me lo dieron por escrito y no apareció ningún gasto extra. Ahora llevo a mis dos hijos.”</p></blockquote>
+        <figcaption>Mirta <span>· General Paz</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="cover" aria-labelledby="os-t">
+  <div class="wrap cover-grid">
+    <h2 class="h2" id="os-t">Obras sociales y prepagas.</h2>
+    <div>
+      <p class="list"><span>OSDE</span><i>·</i> <span>Swiss Medical</span><i>·</i> <span>APROSS</span><i>·</i> <span>Sancor Salud</span><i>·</i> <span>Galeno</span><i>·</i> <span>OMINT</span><i>·</i> <span>Prevención Salud</span><i>·</i> <span>Medifé</span><i>·</i> <span>Avalian</span></p>
+      <p class="small">¿La tuya no está? Escribinos igual: te atendemos como particular y te damos factura para pedir el reintegro.</p>
+    </div>
+  </div>
+</section>
+
+<section class="loc on-ink" id="como-llegar" aria-labelledby="loc-t">
+  <div class="wrap">
+    <h2 class="h2" id="loc-t">Dónde estamos y cuándo.</h2>
+    <div class="loc-grid">
+      <div>
+        <p class="addr">Obispo Trejo al 1100<small>Nueva Córdoba, Córdoba capital. Edificio con ascensor y rampa en la entrada.</small></p>
+        <dl class="hours">
+          <dt>Lunes a viernes</dt><dd>9 a 20 h</dd>
+          <dt>Sábados</dt><dd>9 a 13 h</dd>
+          <dt>Domingos y feriados</dt><dd>Cerrado</dd>
+          <dt>Urgencias</dt><dd>Escribinos y te damos turno en el día</dd>
+        </dl>
+        <a class="text-cta" href="#turno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Pedir turno por WhatsApp</a>
+        <div class="map" role="img" aria-label="Plano esquemático: el consultorio está sobre Obispo Trejo, en Nueva Córdoba">
+          <svg viewBox="0 0 600 340" aria-hidden="true">
+            <rect width="600" height="340" fill="#0E4952"/>
+            <g fill="#14606B">
+              <rect x="20" y="20" width="150" height="90" rx="6"/><rect x="20" y="130" width="150" height="90" rx="6"/><rect x="20" y="240" width="150" height="90" rx="6"/>
+              <rect x="250" y="20" width="130" height="90" rx="6"/><rect x="250" y="240" width="130" height="90" rx="6"/>
+              <rect x="400" y="20" width="180" height="90" rx="6"/><rect x="400" y="130" width="180" height="90" rx="6"/><rect x="400" y="240" width="180" height="90" rx="6"/>
+            </g>
+            <rect x="250" y="130" width="130" height="90" rx="6" fill="#4FD1B0" opacity=".35"/>
+            <rect x="180" y="0" width="60" height="340" fill="#8EE6CF" opacity=".16"/>
+            <text x="218" y="330" transform="rotate(-90 218 330)" fill="#C9F3E6" font-family="Hanken Grotesk, sans-serif" font-size="22" font-weight="700" letter-spacing="2">OBISPO TREJO</text>
+            <text x="315" y="184" text-anchor="middle" fill="#C9F3E6" font-family="Hanken Grotesk, sans-serif" font-size="22" font-weight="600">plaza</text>
+            <text x="490" y="180" text-anchor="middle" fill="#C9F3E6" font-family="Hanken Grotesk, sans-serif" font-size="21" font-weight="600">Nueva Córdoba</text>
+            <g transform="translate(210 70)">
+              <ellipse cx="0" cy="30" rx="16" ry="5" fill="#062A30" opacity=".5"/>
+              <path d="M0 30s-18-15-18-29a18 18 0 0 1 36 0C18 15 0 30 0 30z" fill="#FBFAF5"/>
+              <circle cx="0" cy="1" r="6.5" fill="#0B3D45"/>
+            </g>
+            <rect x="236" y="42" width="150" height="42" rx="9" fill="#FBFAF5"/>
+            <text x="311" y="71" text-anchor="middle" fill="#0B3D45" font-family="Gabarito, sans-serif" font-size="25" font-weight="800">Calicanto</text>
+          </svg>
+        </div>
+      </div>
+      <div class="loc-side">
+        <figure class="shot">
+          <img src="img/consultorio.jpg" width="1400" height="934" loading="lazy" alt="Uno de los consultorios: sillón odontológico, escritorio y piso de madera clara">
+          <figcaption>El consultorio 1, con luz natural.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-grid">
+    <h2 class="h2" id="faq-t">Preguntas que nos hacen seguido.</h2>
+    <div>
+      <details>
+        <summary>¿Atienden urgencias?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Sí. De lunes a sábado guardamos turnos en el día para dolor, golpes o arreglos que se salieron. Escribinos temprano y te decimos a qué hora venir.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto dura una limpieza?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Unos 40 minutos. Si hace más de dos años que no te hacés una, puede llevar dos sesiones; te lo decimos en la primera.</p>
+      </details>
+      <details>
+        <summary>¿Se puede pagar en cuotas?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Sí. Hasta 3 cuotas sin interés con tarjeta de crédito en tratamientos desde $150.000. También efectivo, transferencia y débito.</p>
+      </details>
+      <details>
+        <summary>¿Atienden a chicos?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Sí, desde los 4 años. La primera visita es corta, sin instrumental a la vista, para que se acostumbren al lugar.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="close-t">
+  <div class="wrap">
+    <h2 class="h2" id="close-t">¿Hace mucho que no venís al dentista?</h2>
+    <p>No hace falta que te duela algo. Pedí una consulta, te revisamos y te vas con un plan claro.</p>
+    <a class="cta" href="#turno">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.6 18.6z"/><path d="M9.2 9.3c.3 2.4 2.6 4.6 5.3 5.4"/></svg>
+      Elegir mi turno
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="on-ink">
+  <div class="wrap">
+    <p><strong>Calicanto Odontología</strong> · Obispo Trejo al 1100 · Nueva Córdoba</p>
+    <p>Sitio de demostración. Calicanto Odontología es un negocio ficticio: nombres, precios, testimonios y dirección son inventados. Fotos de <a href="https://unsplash.com" rel="noopener">Unsplash</a>.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var FRASE={"Consulta":"una consulta","Limpieza":"una limpieza","Arreglo de caries":"un arreglo de caries","Blanqueamiento":"un blanqueamiento","Ortodoncia":"ortodoncia","Urgencia":"una urgencia"};
+  var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  var CORTO=["dom","lun","mar","mié","jue","vie","sáb"];
+  var MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+  var FERIADOS=["01-01","03-24","04-02","05-01","05-25","06-20","07-09","12-08","12-25"];
+  var SEMANA=["9:00","10:00","11:30","13:00","15:30","17:00","18:30","19:15"];
+  var CORTITO=["9:00","10:00","11:00","12:00"];
+  function pad(n){return (n<10?"0":"")+n}
+  function key(x){return x.getFullYear()+"-"+pad(x.getMonth()+1)+"-"+pad(x.getDate())}
+  var form=document.getElementById("turno");
+  var tratEl=document.getElementById("trat"),daysEl=document.getElementById("days"),timesEl=document.getElementById("times");
+  var err=document.getElementById("err"),reply=document.getElementById("reply");
+
+  function opt(name,value,html,checked,disabled,label){
+    var id=name+"-"+value.replace(/[^a-z0-9]/gi,"");
+    var w=document.createElement("div");w.className="opt";
+    w.innerHTML='<input type="radio" name="'+name+'" id="'+id+'" value="'+value+'"'+(checked?" checked":"")+(disabled?" disabled":"")+'><label for="'+id+'"'+(label?' aria-label="'+label+'"':'')+'>'+html+'</label>';
+    return w;
+  }
+  
+
+  var days=[],d=new Date();d.setHours(12,0,0,0);
+  while(days.length<6){
+    d.setDate(d.getDate()+1);
+    var md=pad(d.getMonth()+1)+"-"+pad(d.getDate());
+    if(d.getDay()===0||FERIADOS.indexOf(md)>-1)continue;
+    days.push(new Date(d));
+  }
+  daysEl.innerHTML="";
+  var first=0;for(var j=0;j<days.length;j++){if(days[j].getDay()!==6){first=j;break}}
+  days.forEach(function(x,i){
+    daysEl.appendChild(opt("dia",key(x),'<span>'+CORTO[x.getDay()]+'</span><b class="num">'+x.getDate()+'</b><span>'+MESES[x.getMonth()]+'</span>',i===first,false,DIAS[x.getDay()]+" "+x.getDate()+" de "+MESES[x.getMonth()]));
+  });
+
+  function slotsFor(x){
+    var md=pad(x.getMonth()+1)+"-"+pad(x.getDate());
+    return (x.getDay()===6||md==="12-24"||md==="12-31")?CORTITO:SEMANA;
+  }
+  function selectedDay(){
+    var v=form.querySelector('input[name=dia]:checked').value;
+    for(var i=0;i<days.length;i++)if(key(days[i])===v)return days[i];
+  }
+  function renderTimes(){
+    var x=selectedDay(),list=slotsFor(x),seed=x.getDate()*7+x.getMonth()*13;
+    var prev=(form.querySelector('input[name=hora]:checked')||{}).value;
+    timesEl.innerHTML="";
+    var free=0;
+    list.forEach(function(t,i){
+      var taken=((seed+i*5)%7)<3 && (free+(list.length-i))>2;
+      if(!taken)free++;
+      timesEl.appendChild(opt("hora",t,t,!taken&&t===prev,taken,taken?t+", ocupado":null));
+    });
+    document.getElementById("day-picked").textContent=DIAS[x.getDay()]+" "+x.getDate()+"/"+(x.getMonth()+1);
+    document.getElementById("time-hint").textContent=free+" libres";
+  }
+  renderTimes();
+  function hide(){reply.classList.remove("show")}
+  daysEl.addEventListener("change",function(){renderTimes();hide()});
+  tratEl.addEventListener("change",hide);
+  timesEl.addEventListener("change",function(){err.classList.remove("show");hide()});
+
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var h=form.querySelector('input[name=hora]:checked');
+    if(!h){
+      err.textContent="Falta elegir la hora: tocá uno de los horarios libres.";
+      err.classList.add("show");
+      var first=timesEl.querySelector("input:not(:disabled)");if(first)first.focus();
+      return;
+    }
+    err.classList.remove("show");
+    var x=selectedDay(),t=form.querySelector('input[name=trat]:checked').value;
+    var msg="¡Hola! Quiero un turno para "+(FRASE[t]||t.toLowerCase())+" el "+DIAS[x.getDay()]+" "+pad(x.getDate())+"/"+pad(x.getMonth()+1)+" a las "+h.value+". ¿Está disponible?";
+    document.getElementById("msg").textContent=msg;
+    var now=new Date();document.getElementById("msg-time").textContent=now.getHours()+":"+pad(now.getMinutes());
+    reply.classList.remove("show");void reply.offsetWidth;reply.classList.add("show");
+    var r=reply.getBoundingClientRect();
+    if(r.bottom>window.innerHeight)reply.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"end"});
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#turno"]'),function(a){
+    a.addEventListener("click",function(){setTimeout(function(){form.focus({preventScroll:true})},500)});
+  });
+})();
+</script>
+</body>
+</html>
