@@ -12,3 +12,10 @@ Todas las fotos son de Unsplash (licencia Unsplash, uso libre). Recortadas y com
 | img/caro.jpg | https://unsplash.com/photos/man-does-push-ups-with-woman-spotting-him-chXrzX3WjEw |
 | img/barras.jpg | https://unsplash.com/photos/AzX5iNFYBMY |
 | img/cajones.jpg | https://unsplash.com/photos/wy_L8W0zcpI |
+
+# Tipografía
+
+- Archivo (Google Fonts, SIL Open Font License), eje de ancho 62–125.
+- Sin librerías de JavaScript: el movimiento es CSS.
+
+En uso: cajones (hero), martin, flor, caro (profes), barras (el lugar). charla, clase y grupo quedan en la carpeta pero la página ya no las usa.

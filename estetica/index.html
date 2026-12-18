@@ -2,298 +2,308 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Jarilla · Estética y Bienestar en Cerro de las Rosas, Córdoba</title>
-<meta name="description" content="Centro de estética en Cerro de las Rosas, Córdoba. Limpieza facial, masajes, depilación definitiva, manos y pestañas. Armá tu sesión con la carta de cabina y reservá por WhatsApp.">
+<meta name="description" content="Centro de estética en Cerro de las Rosas, Córdoba. Limpieza facial, masajes, depilación láser, manos y pestañas. Armá tu sesión con la carta y reservá por WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jarilla · Estética y Bienestar">
-<meta property="og:description" content="La carta de cabina: elegí tus tratamientos, mirá el total y reservá por WhatsApp. Av. Rafael Núñez, Cerro de las Rosas, Córdoba.">
-<meta property="og:image" content="img/facial-mascara.jpg">
+<meta property="og:description" content="La carta de cabina con precios. Av. Rafael Núñez, Cerro de las Rosas, Córdoba.">
+<meta property="og:image" content="img/hero-poster.jpg">
 <meta property="og:locale" content="es_AR">
-<meta name="theme-color" content="#4a1020">
+<meta name="theme-color" content="#370b17">
+<link rel="preload" as="image" href="img/hero-m.jpg" media="(max-width: 767px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-poster.jpg" media="(min-width: 768px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gloock&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ground:#4a1020;
-  --ground-deep:#3a0b18;
-  --ground-lift:#5a1729;
-  --line:#7a3444;
-  --rose:#f6dedb;
-  --rose-2:#dcaeb2;
-  --rose-3:#c48f95;
-  --ink:#4a1020;
-  --ink-2:#7a2f3f;
+  /* one dominant (wine), one loud (pistachio, WhatsApp only), blush ground */
+  --blush:#f1d9dc;
+  --blush-2:#e8c7cc;
+  --ink:#2a1418;
+  --ink-2:#6b4149;
+  --wine:#4a1020;
+  --wine-deep:#370b17;
+  --wine-lift:#5c182b;
+  --wine-line:#7a3444;
+  --rose:#f6e3de;
+  --rose-2:#e0b9ba;
   --pista:#bfe08f;
   --pista-deep:#a6cc6f;
   --pista-ink:#22300f;
-  --display:"Gloock", Georgia, "Times New Roman", serif;
-  --body:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display:"Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --body:"Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ease:cubic-bezier(.16,1,.3,1);
-  --wrap:min(1200px, 100% - 2.5rem);
+  /* spacing scale: 4 8 16 24 32 48 64 96 128 */
+  --s4:.25rem;--s8:.5rem;--s16:1rem;--s24:1.5rem;--s32:2rem;--s48:3rem;--s64:4rem;--s96:6rem;--s128:8rem;
+  --r:2px;
+  --wrap:min(1240px, 100% - 2.5rem);
+  --strip:2rem;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:3rem;scrollbar-color:var(--rose-3) var(--ground-deep);scrollbar-width:thin}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--s48);scrollbar-color:var(--wine-line) var(--blush-2);scrollbar-width:thin;overflow-x:clip}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 ::-webkit-scrollbar{width:10px}
-::-webkit-scrollbar-track{background:var(--ground-deep)}
-::-webkit-scrollbar-thumb{background:var(--line);border-radius:10px;border:2px solid var(--ground-deep)}
-::-webkit-scrollbar-thumb:hover{background:var(--rose-3)}
-::selection{background:var(--pista);color:var(--pista-ink)}
-body{margin:0;background:var(--ground);color:var(--rose);font-family:var(--body);font-size:1.0625rem;line-height:1.6;caret-color:var(--pista);overflow-x:hidden}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--pista);outline-offset:3px;border-radius:4px}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+::-webkit-scrollbar-track{background:var(--blush-2)}
+::-webkit-scrollbar-thumb{background:var(--wine-line);border-radius:10px;border:2px solid var(--blush-2)}
+::selection{background:var(--wine);color:var(--rose)}
+body{margin:0;background:var(--blush);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.55;caret-color:var(--wine);overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.24em}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px;border-radius:var(--r)}
+h1,h2,h3{font-family:var(--display);font-kerning:normal;text-rendering:optimizeLegibility;font-weight:400;font-optical-sizing:auto;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,5.6vw,4.25rem)}
 p{margin:0;text-wrap:pretty}
 .wrap{width:var(--wrap);margin-inline:auto}
 .num{font-variant-numeric:tabular-nums lining-nums}
+.k{margin-right:-.07em}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .icon{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.media{position:relative;overflow:hidden;background:var(--blush-2)}
+.media img{width:100%;height:100%;object-fit:cover}
+.on-wine{background:var(--wine);color:var(--rose)}
+.on-wine ::selection{background:var(--rose);color:var(--wine)}
+.on-wine :focus-visible{outline-color:var(--rose)}
+
+/* section rhythm: three paddings by importance, never the same twice in a row */
+.pad-l{padding-block:var(--s96)}
+.pad-m{padding-block:var(--s64)}
+.pad-s{padding-block:var(--s48)}
+@media (min-width:860px){.pad-l{padding-block:var(--s128)}.pad-m{padding-block:var(--s96)}.pad-s{padding-block:var(--s64)}}
+.head{margin-bottom:var(--s24)}
+
+/* buttons: square-cornered; chips are the only pills */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s8);min-height:52px;padding:var(--s16) var(--s24);border-radius:var(--r);border:0;font:inherit;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease)}
+.btn .icon{transition:transform .35s var(--ease)}
+.btn:hover .icon{transform:translateX(3px)}
+.btn-rose{background:var(--rose);color:var(--wine)}
+.btn-rose:hover{background:#fff}
+.btn-wine{background:var(--wine);color:var(--rose)}
+.btn-wine:hover{background:#651a2e}
+.tlink{display:inline-flex;align-items:center;gap:var(--s8);min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:.3em}
 
 /* demo strip */
-.demo{position:sticky;top:0;z-index:50;background:var(--ground-deep);color:var(--rose-2);font-size:.75rem;letter-spacing:.02em;text-align:center;padding:.4rem 1rem;border-bottom:1px solid var(--line)}
+.demo{position:sticky;top:0;z-index:60;height:var(--strip);display:flex;align-items:center;justify-content:center;background:var(--wine-deep);color:var(--rose);font-size:.75rem;padding:0 var(--s16);border-bottom:1px solid var(--wine-line)}
 
-/* header */
-.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}
-.brand{display:flex;align-items:baseline;gap:.6rem;text-decoration:none}
-.brand b{font-family:var(--display);font-weight:400;font-size:1.75rem;letter-spacing:-.01em;line-height:1}
-.brand span{font-size:.8125rem;color:var(--rose-2)}
-.nav{display:none;gap:1.75rem;font-size:.9375rem}
-.nav a{text-decoration:none;color:var(--rose-2);padding-block:.6rem}
-.nav a:hover{color:var(--rose);text-decoration:underline}
-.top-cta{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.5rem 1rem;border:1px solid var(--rose-3);border-radius:999px;text-decoration:none;font-weight:600;font-size:.9375rem}
-.top-cta:hover{background:var(--rose);color:var(--ink);border-color:var(--rose)}
-@media (min-width:900px){.nav{display:flex}}
-@media (max-width:959px){.top-cta{display:none}}
-@media (max-width:420px){.brand span{display:none}}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-bottom:4rem}
-.hero-intro h1{font-size:clamp(2.35rem,8.6vw,5.75rem);letter-spacing:-.03em;line-height:.98}
-.hero-intro h1 em{font-style:normal;color:var(--rose-2)}
-.lede{margin-top:1rem;color:var(--rose-2);max-width:34ch;font-size:1.0625rem}
-.hero-photo{display:none}
-.tint{position:relative;background:var(--ground-deep);overflow:hidden;border-radius:2px}
-.tint img{filter:saturate(.85) contrast(1.02)}
-.tint::after{content:"";position:absolute;inset:0;background:var(--ground);mix-blend-mode:multiply;opacity:.22;pointer-events:none}
-@media (min-width:960px){
-  .hero{grid-template-columns:minmax(0,1fr) minmax(0,31rem);gap:4rem;align-items:start;padding-top:2rem;padding-bottom:6rem}
-  .hero-intro{position:sticky;top:5rem;align-self:start}
-  .hero-photo{display:block;margin-top:2.5rem;aspect-ratio:4/3}
-  .hero-photo img{width:100%;height:100%;object-fit:cover}
-  .lede{font-size:1.1875rem}
+/* ---------- hero: photo and type side by side, no scrim ---------- */
+.hero{background:var(--wine-deep);color:var(--rose);display:grid;grid-template-rows:auto 1fr;position:relative}
+.hero-media{position:relative;aspect-ratio:27/26;overflow:hidden;background:#2b1a17}
+.hero-media img,.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-media video{opacity:0;transition:opacity 1.6s var(--ease)}
+.hero-media video.on{opacity:1}
+@media (prefers-reduced-motion:no-preference){.hero-media img,.hero-media video{animation:kb 20s var(--ease) both}}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-text{padding:var(--s24) 0 var(--s48)}
+.top{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:var(--s16) 1.25rem}
+.top-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s16);background:var(--wine-deep);color:var(--rose);font-weight:600;font-size:.9375rem;text-decoration:none;border-radius:var(--r)}
+.top-cta:hover{background:var(--wine)}
+.nav{display:none}
+.wordmark{display:block;font-size:clamp(4.5rem,30vw,13rem);line-height:.95;letter-spacing:-.045em;margin-left:-.04em}
+.wordmark.split{overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.wordmark .ch{display:inline-block}
+@media (prefers-reduced-motion:no-preference){.wordmark.split .ch{animation:rise 1.5s var(--ease) both;animation-delay:calc(var(--i) * 60ms + 100ms)}}
+@keyframes rise{from{transform:translateY(115%)}to{transform:none}}
+.hero-sub{font-family:var(--body);font-size:1rem;letter-spacing:0;line-height:1.5;color:var(--rose-2);margin-top:var(--s16)}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s8) var(--s24);margin-top:var(--s32)}
+@media (min-width:768px){
+  .hero{grid-template-rows:none;grid-template-columns:minmax(0,5fr) minmax(0,7fr);height:min(calc(100svh - var(--strip)),44rem);min-height:34rem}
+  .hero-media{order:2;aspect-ratio:auto;height:100%}
+  .hero-media img,.hero-media video{object-position:92% 55%}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:var(--s96) var(--s48) var(--s48) max(1.25rem,(100vw - 1240px)/2)}
+  .top{left:auto;right:max(1.25rem,(100vw - 1240px)/2);padding:var(--s16) 0}
+  .wordmark{font-size:clamp(5rem,11.5vw,12rem)}
+  .nav{display:flex;position:absolute;top:var(--s24);left:max(1.25rem,(100vw - 1240px)/2);gap:var(--s24);font-size:.9375rem;z-index:3}
+  .nav a{color:var(--rose-2);text-decoration:none;padding-block:var(--s8)}
+  .nav a:hover{color:var(--rose);text-decoration:underline}
 }
 
-/* carta */
-.carta{position:relative}
-.carta-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--rose-3)}
-.carta-head h2{font-size:1.75rem}
-.carta-head p{font-size:.8125rem;color:var(--rose-2);text-align:right}
-.cat{margin-top:1.5rem}
-.cat h3{font-family:var(--body);font-weight:600;font-size:.8125rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rose-2);padding-bottom:.35rem}
+/* ---------- ritual ---------- */
+.steps{list-style:none;margin:0;padding:0}
+.step-img{aspect-ratio:4/5;margin-bottom:var(--s16);border-radius:var(--r)}
+.step-time{font-size:.875rem;font-weight:600;color:var(--wine)}
+.step h3{font-size:clamp(1.6rem,4vw,2.6rem);margin-top:var(--s4)}
+.step p.t{color:var(--ink-2);margin-top:var(--s8);max-width:34ch}
+.ritual-cta{margin-top:var(--s32);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s16) var(--s24)}
+.ritual-stage{display:none}
+@media (max-width:959px){
+  .steps{display:flex;gap:var(--s16);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.25rem;padding:0 1.25rem var(--s8);scroll-padding-inline:1.25rem;scrollbar-width:none;overscroll-behavior-x:contain}
+  .steps::-webkit-scrollbar{display:none}
+  .step{flex:0 0 76%;scroll-snap-align:start}
+}
+@media (min-width:960px){
+  .ritual-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s96)}
+  .ritual:not(.is-staged) .steps{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s32)}
+  .ritual.is-staged .ritual-stage{display:block;position:sticky;top:calc(var(--strip) + var(--s32));height:calc(100vh - var(--strip) - var(--s64));max-height:48rem}
+  .ritual.is-staged .step-img{display:none}
+  .ritual.is-staged .step{min-height:56vh;display:flex;flex-direction:column;justify-content:center}
+  .ritual.is-staged .step h3{transition:color .6s var(--ease)}
+  .ritual.is-staged .step.on h3{color:var(--wine)}
+  .ritual-stage .media{position:absolute;inset:0;border-radius:var(--r)}
+  .ritual-meter{position:absolute;left:var(--s16);bottom:var(--s16);z-index:3;padding:var(--s8) var(--s16);background:var(--wine-deep);color:var(--rose);font-size:.875rem;font-weight:600;border-radius:var(--r)}
+}
+
+/* ---------- carta ---------- */
+.carta-head{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s16);flex-wrap:wrap}
+.carta-head h2{font-size:clamp(2.6rem,8vw,6rem);line-height:1}
+.carta-head p{font-size:.875rem;color:var(--rose-2)}
+.carta-grid{display:grid;grid-template-columns:minmax(0,1fr)}
+.carta-side{display:contents}
+@media (min-width:960px){
+  .carta-grid{grid-template-columns:minmax(0,1fr) minmax(0,23rem);gap:var(--s64);align-items:start}
+  .carta-side{display:block;position:sticky;top:calc(var(--strip) + var(--s24))}
+}
+.cat+.cat{margin-top:var(--s32)}
+.cat h3{font-family:var(--body);font-size:.875rem;font-weight:600;letter-spacing:0;color:var(--rose-2);margin-bottom:var(--s8)}
 .items{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:1.5rem minmax(0,1fr);column-gap:.75rem;width:100%;text-align:left;font:inherit;color:inherit;background:transparent;border:0;border-radius:6px;padding:.7rem .6rem .75rem;margin-inline:-.6rem;width:calc(100% + 1.2rem);cursor:pointer;transition:background-color .25s var(--ease)}
-.item:hover{background:var(--ground-lift)}
-.item[aria-pressed="true"]{background:var(--ground-lift)}
-.mark{grid-row:1 / span 2;width:1.5rem;height:1.5rem;margin-top:.15rem;border:1.5px solid var(--rose-3);border-radius:50%;display:grid;place-items:center;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .4s var(--ease)}
-.mark svg{width:.9rem;height:.9rem;fill:none;stroke:var(--pista-ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s var(--ease) .05s}
-.item:hover .mark{border-color:var(--rose)}
-.item[aria-pressed="true"] .mark{background:var(--pista);border-color:var(--pista);transform:scale(1.06)}
+.item{display:grid;grid-template-columns:1.5rem minmax(0,1fr);column-gap:var(--s16);text-align:left;font:inherit;color:inherit;background:transparent;border:0;border-radius:var(--r);padding:var(--s16) var(--s8);margin-inline:calc(-1 * var(--s8));width:calc(100% + var(--s16));cursor:pointer;transition:background-color .25s var(--ease)}
+.item:hover,.item[aria-pressed="true"]{background:var(--wine-lift)}
+.mark{grid-row:1 / span 2;width:1.5rem;height:1.5rem;margin-top:var(--s4);border:1.5px solid var(--rose-2);border-radius:50%;display:grid;place-items:center;transition:background-color .3s var(--ease),border-color .3s var(--ease)}
+.mark svg{width:.9rem;height:.9rem;fill:none;stroke:var(--wine);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s var(--ease) .05s}
+.item[aria-pressed="true"] .mark{background:var(--rose);border-color:var(--rose)}
 .item[aria-pressed="true"] .mark svg{stroke-dashoffset:0}
-.row{display:flex;align-items:baseline;gap:.5rem;min-width:0}
-.name{font-family:var(--display);font-size:1.25rem;line-height:1.3}
-.item[aria-pressed="true"] .name{color:var(--pista)}
-.leader{flex:1;min-width:1rem;height:1px;align-self:flex-end;margin-bottom:.4rem;background-image:radial-gradient(circle,var(--rose-3) 1px,transparent 1.3px);background-size:7px 3px;background-repeat:repeat-x;height:3px}
-.price{font-weight:600;white-space:nowrap;font-size:1.0625rem}
-.desc{display:flex;justify-content:space-between;gap:1rem;font-size:.875rem;color:var(--rose-2);line-height:1.45;margin-top:.15rem}
-.desc .dur{white-space:nowrap;display:inline-flex;align-items:center;gap:.3rem}
-.desc .dur .icon{width:.95em;height:.95em}
-
-.gift-opt{display:flex;align-items:center;gap:.75rem;margin-top:1.25rem;padding:.6rem 0;min-height:44px;font-size:.9375rem;color:var(--rose-2);cursor:pointer}
-.gift-opt input{appearance:none;width:1.25rem;height:1.25rem;margin:0;border:1.5px solid var(--rose-3);border-radius:4px;display:grid;place-items:center;cursor:pointer;flex:none}
-.gift-opt input::after{content:"";width:.55rem;height:.3rem;border-left:2px solid var(--pista-ink);border-bottom:2px solid var(--pista-ink);transform:rotate(-45deg) translate(1px,-1px);opacity:0}
-.gift-opt input:checked{background:var(--pista);border-color:var(--pista)}
+.row{display:flex;align-items:baseline;gap:var(--s8);min-width:0}
+.name{font-family:var(--display);font-size:1.35rem;line-height:1.2}
+.item[aria-pressed="true"] .name{color:#fff}
+.leader{flex:1;min-width:var(--s16);align-self:flex-end;margin-bottom:var(--s8);background-image:radial-gradient(circle,var(--wine-line) 1px,transparent 1.3px);background-size:7px 3px;background-repeat:repeat-x;height:3px}
+.price{font-weight:600;white-space:nowrap}
+@media (max-width:767px){.leader{display:none}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--s16)}}
+.desc{display:flex;justify-content:space-between;gap:var(--s16);font-size:.9375rem;color:var(--rose-2);margin-top:var(--s4)}
+.desc .dur{white-space:nowrap}
+.gift-opt{display:flex;align-items:center;gap:var(--s16);margin-top:var(--s16);min-height:44px;font-size:.9375rem;color:var(--rose-2);cursor:pointer}
+.gift-opt input{appearance:none;width:1.25rem;height:1.25rem;margin:0;border:1.5px solid var(--rose-2);border-radius:var(--r);display:grid;place-items:center;cursor:pointer;flex:none}
+.gift-opt input::after{content:"";width:.55rem;height:.3rem;border-left:2px solid var(--wine);border-bottom:2px solid var(--wine);transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+.gift-opt input:checked{background:var(--rose);border-color:var(--rose)}
 .gift-opt input:checked::after{opacity:1}
-.gift-opt:hover input{border-color:var(--rose)}
-
-/* session panel */
-.sesion{position:sticky;bottom:0;z-index:5;margin-top:1rem;margin-inline:-1.25rem;padding:.85rem 1.25rem calc(.85rem + env(safe-area-inset-bottom));background:var(--ground-deep);border-top:1px solid var(--line);box-shadow:0 -12px 24px -12px rgba(20,2,8,.6)}
-.sesion::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% + 1px);height:24px;background:linear-gradient(to top,var(--ground),rgba(74,16,32,0));pointer-events:none}
-@media (min-width:960px){.sesion{margin-inline:0;border:1px solid var(--line);border-radius:10px;padding:1rem 1.25rem;bottom:1rem}}
-.sesion-line{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem}
-.sesion-label{font-size:.8125rem;color:var(--rose-2)}
-.sesion-picks{font-size:.875rem;color:var(--rose);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.sesion-total{display:flex;align-items:baseline;gap:.6rem;white-space:nowrap}
+.sesion{position:sticky;bottom:0;z-index:5;margin-top:var(--s16);margin-inline:-1.25rem;padding:var(--s16) 1.25rem calc(var(--s16) + env(safe-area-inset-bottom));background:var(--wine-deep);box-shadow:0 -12px 24px -12px rgba(20,2,8,.6)}
+@media (min-width:960px){.sesion{position:relative;margin:0;padding:var(--s24);border-radius:var(--r);box-shadow:0 32px 64px -32px rgba(10,0,4,.7)}}
+.sesion-line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--s8) var(--s16)}
+.sesion-label{font-family:var(--display);font-size:1.25rem;white-space:nowrap}
+@media (min-width:960px){.sesion-label{font-size:1.75rem}}
+.sesion-picks{font-size:.875rem;color:var(--rose-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;margin-top:var(--s4)}
+@media (min-width:960px){.sesion-picks{white-space:normal;font-size:.9375rem}}
+.sesion-total{display:flex;align-items:baseline;gap:var(--s8);white-space:nowrap}
 .sesion-total .t-dur{font-size:.875rem;color:var(--rose-2)}
 .sesion-total .t-price{font-family:var(--display);font-size:1.6rem;line-height:1}
-.sesion-total s{font-size:.8125rem;color:var(--rose-3)}
-.sesion-total .t-price.bump{animation:bump .55s var(--ease)}
-@keyframes bump{0%{transform:translateY(.25em);opacity:.3;filter:blur(2px)}100%{transform:none;opacity:1;filter:none}}
-.btn-wa{display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;min-height:50px;margin-top:.7rem;padding:.75rem 1.25rem;border:0;border-radius:999px;background:var(--pista);color:var(--pista-ink);font:inherit;font-weight:700;font-size:1rem;cursor:pointer;box-shadow:0 2px 0 var(--pista-deep),0 8px 18px -8px rgba(0,0,0,.5);transition:background-color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease)}
-.btn-wa:hover{background:#cdea9f;transform:translateY(-1px)}
-.btn-wa:active{transform:translateY(1px);box-shadow:0 1px 0 var(--pista-deep)}
-.btn-wa[aria-disabled="true"]{background:#6b2436;color:var(--rose);box-shadow:none;cursor:pointer;transform:none}
-.btn-wa[aria-disabled="true"]:hover{background:#782a3e}
+@media (min-width:960px){.sesion-total .t-price{font-size:2.25rem}}
+.sesion-total s{font-size:.8125rem;color:var(--rose-2)}
 .sesion-total[hidden]{display:none}
+.sesion-total .t-price.bump{animation:bump .55s var(--ease)}
+@keyframes bump{0%{transform:translateY(.25em);opacity:.3}100%{transform:none;opacity:1}}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:var(--s8);width:100%;min-height:52px;margin-top:var(--s16);padding:var(--s16) var(--s24);border:0;border-radius:var(--r);background:var(--pista);color:var(--pista-ink);font:inherit;font-weight:700;font-size:1rem;cursor:pointer;transition:background-color .2s var(--ease)}
+.btn-wa:hover{background:#cdea9f}
+.btn-wa[aria-disabled="true"]{background:var(--wine-lift);color:var(--rose)}
 .btn-wa .icon{width:1.3em;height:1.3em;stroke-width:1.7}
-.hint{font-size:.8125rem;color:var(--rose-2);margin-top:.5rem;min-height:0}
+.hint{font-size:.8125rem;color:var(--rose-2);margin-top:var(--s8)}
 .hint:empty{display:none}
-
-/* whatsapp bubble */
-.wa{margin-top:1.25rem;padding:1.25rem 1.25rem 1.1rem;background:#2b0710;border-radius:10px;border:1px solid var(--line)}
+.wa{margin-top:var(--s16);padding:var(--s24);background:#2b0710;border-radius:var(--r)}
 .wa[hidden]{display:none}
 .wa-chat{display:flex;justify-content:flex-end}
-.bubble{position:relative;max-width:22rem;background:#d9f2bd;color:#16210b;border-radius:10px 0 10px 10px;padding:.75rem 1rem .55rem;font-size:.9375rem;line-height:1.5;box-shadow:0 1px 1px rgba(0,0,0,.25)}
+.bubble{position:relative;max-width:22rem;background:#d9f2bd;color:#16210b;border-radius:10px 0 10px 10px;padding:var(--s16) var(--s16) var(--s8);font-size:.9375rem;line-height:1.5;box-shadow:0 1px 1px rgba(0,0,0,.25)}
 .bubble::after{content:"";position:absolute;top:0;right:-8px;border-top:10px solid #d9f2bd;border-right:9px solid transparent}
-.bubble-meta{display:flex;justify-content:flex-end;align-items:center;gap:.25rem;font-size:.6875rem;color:#4f6a35;margin-top:.15rem}
+.bubble-meta{display:flex;justify-content:flex-end;align-items:center;gap:var(--s4);font-size:.6875rem;color:#4f6a35;margin-top:var(--s4)}
 .bubble-meta svg{width:1rem;height:.7rem;fill:none;stroke:#3f8bc9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.wa-note{display:flex;gap:.5rem;margin-top:.9rem;font-size:.8125rem;color:var(--rose-2)}
-.wa-note .icon{margin-top:.1rem;width:1rem;height:1rem}
+.wa-note{display:flex;gap:var(--s8);margin-top:var(--s16);font-size:.8125rem;color:var(--rose-2)}
+.wa-note .icon{margin-top:var(--s4);width:1rem;height:1rem}
 @media (prefers-reduced-motion:no-preference){
   .wa.open{animation:wa-in .6s var(--ease)}
   .wa.open .bubble{animation:bubble-in .55s var(--ease) .12s both}
 }
-@keyframes wa-in{from{clip-path:inset(0 0 100% 0 round 10px)}to{clip-path:inset(0 0 0 0 round 10px)}}
+@keyframes wa-in{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes bubble-in{from{opacity:0;transform:translateY(8px) scale(.96);transform-origin:100% 0}to{opacity:1;transform:none}}
 
-/* shared section rhythm */
-section{scroll-margin-top:2.5rem}
-.sec{padding-block:5rem}
-.sec h2{font-size:clamp(2.1rem,6vw,4.25rem);letter-spacing:-.03em;line-height:1.1}
-.body-copy{color:var(--rose-2);max-width:62ch}
-.body-copy p+p{margin-top:1rem}
-.link-cta{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:.3em}
-.link-cta .icon{transition:transform .3s var(--ease)}
-.link-cta:hover .icon{transform:translateX(3px)}
-
-/* inverted pale-rose sections */
-.inv{background:var(--rose);color:var(--ink)}
-.inv .body-copy{color:var(--ink-2)}
-.inv ::selection{background:var(--ink);color:var(--rose)}
-.inv :focus-visible{outline-color:var(--ink)}
-
-/* promo */
-.promo-grid{display:grid;gap:2.5rem;align-items:center}
-.promo h2 em{font-style:normal;display:block;color:var(--ink-2);line-height:1.15;margin-top:.15em}
-.promo-price{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid #d9b5b5}
-.promo-price strong{font-family:var(--display);font-weight:400;font-size:clamp(3rem,10vw,5.5rem);line-height:.9;letter-spacing:-.03em}
-.promo-price s{color:var(--ink-2)}
-.promo-price span{font-size:.9375rem;color:var(--ink-2)}
-.promo .body-copy{margin-top:1.25rem}
-.btn-ink{display:inline-flex;align-items:center;gap:.55rem;min-height:48px;margin-top:1.75rem;padding:.75rem 1.4rem;border-radius:999px;background:var(--ink);color:var(--rose);font:inherit;font-weight:600;border:0;cursor:pointer;text-decoration:none;transition:background-color .2s var(--ease)}
-.btn-ink:hover{background:#651a2e}
-.promo-photo{aspect-ratio:4/5;max-height:38rem}
-.promo-photo img{width:100%;height:100%;object-fit:cover}
-@media (min-width:860px){.promo-grid{grid-template-columns:1.1fr .9fr;gap:5rem}}
-
-/* el lugar */
-.lugar-grid{display:grid;gap:1.25rem}
-.lugar-big{aspect-ratio:3/2}
-.lugar-big img,.lugar-small img{width:100%;height:100%;object-fit:cover}
-.lugar-small{aspect-ratio:3/2}
-.lugar-text h2{margin-bottom:1.5rem}
+/* ---------- promo: photo with the price set on its edge ---------- */
+.promo{background:var(--blush-2)}
+.promo-grid{display:grid}
+.promo-photo{aspect-ratio:4/3}
+.promo-photo img{object-position:42% 50%}
+.promo-card{position:relative;margin:calc(-1 * var(--s64)) var(--s16) 0;background:var(--wine);color:var(--rose);padding:var(--s32) var(--s24)}
+.promo-card h2{font-size:1.75rem}
+.promo-price{font-family:var(--display);font-size:clamp(3.5rem,14vw,7rem);line-height:1;letter-spacing:-.03em;margin-top:var(--s8)}
+.promo-meta{font-size:.9375rem;color:var(--rose-2);margin-top:var(--s8)}
+.promo-card .btn{margin-top:var(--s24)}
 @media (min-width:860px){
-  .lugar-grid{grid-template-columns:repeat(12,1fr);grid-template-rows:auto auto;gap:2rem}
-  .lugar-big{grid-column:1 / 9;grid-row:1 / 3;aspect-ratio:auto;min-height:34rem}
-  .lugar-text{grid-column:9 / 13;grid-row:1;align-self:end}
-  .lugar-small{grid-column:9 / 13;grid-row:2;align-self:start}
+  .promo-grid{grid-template-columns:7fr 5fr;align-items:end}
+  .promo-photo{aspect-ratio:3/2}
+  .promo-card{margin:0 0 var(--s64) calc(-1 * var(--s96));padding:var(--s48)}
 }
 
-/* equipo */
-.equipo-head{display:grid;gap:1rem;margin-bottom:3rem}
-@media (min-width:860px){.equipo-head{grid-template-columns:1fr 1fr;align-items:end}}
-.equipo{list-style:none;margin:0;padding:0;display:grid;gap:2.5rem}
+/* ---------- equipo ---------- */
+.equipo{list-style:none;margin:var(--s32) 0 0;padding:0;display:grid;gap:var(--s32)}
 .persona figure{margin:0}
-.persona .tint{aspect-ratio:4/5}
-.persona img{width:100%;height:100%;object-fit:cover}
-.persona h3{font-size:1.75rem;margin-top:1rem}
-.persona .rol{font-weight:600;font-size:.9375rem;margin-top:.15rem}
-.persona p.bio{color:var(--rose-2);font-size:.9375rem;margin-top:.5rem;max-width:40ch}
-@media (min-width:700px){
-  .equipo{grid-template-columns:1.25fr 1fr 1fr;align-items:start;gap:2rem}
-  .persona:nth-child(2){margin-top:5rem}
-  .persona:nth-child(3){margin-top:2.5rem}
+.persona .media{aspect-ratio:4/5;border-radius:var(--r)}
+.persona img{filter:grayscale(1) contrast(1.08)}
+.persona .media::after{content:"";position:absolute;inset:0;background:var(--wine);mix-blend-mode:screen;opacity:.55;pointer-events:none}
+.persona h3{font-size:1.9rem;margin-top:var(--s16)}
+.persona .rol{font-weight:600;font-size:.9375rem;color:var(--wine)}
+.persona .bio{color:var(--ink-2);font-size:.9375rem;margin-top:var(--s4);max-width:32ch}
+@media (min-width:700px){.equipo{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:479px){
+  .persona figure{display:grid;grid-template-columns:40% 1fr;gap:var(--s16);align-items:center}
+  .persona h3{margin-top:0;font-size:1.6rem}
 }
-.persona .rol{color:var(--rose)}
 
-/* testimonios */
-.voces{display:grid;gap:3rem}
-.voces blockquote{margin:0}
-.voces blockquote p{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.3;letter-spacing:-.015em}
-.voces footer{margin-top:.85rem;font-size:.9375rem;color:var(--ink-2)}
-.voces footer b{color:var(--ink);font-weight:600}
-@media (min-width:860px){
-  .voces{grid-template-columns:repeat(6,1fr);row-gap:4rem}
-  .voces blockquote:nth-child(1){grid-column:1 / 5}
-  .voces blockquote:nth-child(2){grid-column:3 / 7}
-  .voces blockquote:nth-child(3){grid-column:1 / 5}
-}
-.voces-title{margin-bottom:3rem}
+/* ---------- voz ---------- */
+.voz blockquote{margin:0}
+.voz blockquote p{max-width:17ch;font-family:var(--display);font-size:clamp(2rem,5.4vw,4.5rem);line-height:1.15;letter-spacing:-.02em}
+.voz footer{margin-top:var(--s24);color:var(--rose-2)}
+.voz footer b{color:var(--rose);font-weight:600}
+.voz .note{font-size:.8125rem;color:var(--rose-2);margin-top:var(--s8)}
 
-/* regalo */
-.regalo-grid{display:grid;gap:3rem;align-items:center}
-@media (min-width:860px){.regalo-grid{grid-template-columns:1fr 1fr;gap:5rem}}
-.vale{position:relative;max-width:26rem;margin-inline:auto;background:var(--rose);color:var(--ink);padding:2rem 1.75rem 1.6rem;border-radius:4px;transform:rotate(-2.5deg);box-shadow:0 24px 40px -18px rgba(10,0,4,.7),0 4px 10px -4px rgba(10,0,4,.4)}
-.vale::before,.vale::after{content:"";position:absolute;top:58%;width:22px;height:22px;border-radius:50%;background:var(--ground)}
-.vale::before{left:-11px}.vale::after{right:-11px}
-.vale-brand{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;color:var(--ink-2)}
-.vale-brand b{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--ink)}
-.vale-para{font-family:var(--display);font-size:2.25rem;line-height:1.15;margin-top:1.5rem}
-.vale-items{margin-top:1rem;font-size:.9375rem;color:var(--ink-2);padding-bottom:1.1rem;border-bottom:1.5px dashed #c9a0a5}
-.vale-foot{display:flex;justify-content:space-between;margin-top:1rem;font-size:.8125rem;color:var(--ink-2)}
-.montos{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;padding:0;list-style:none}
-.monto{min-height:44px;padding:.6rem 1.1rem;border:1px solid var(--rose-3);border-radius:999px;background:transparent;color:var(--rose);font:inherit;font-size:.9375rem;font-variant-numeric:tabular-nums;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease)}
-.monto:hover{border-color:var(--rose);background:var(--ground-lift)}
-.monto[aria-pressed="true"]{background:var(--pista);border-color:var(--pista);color:var(--pista-ink);font-weight:600}
-
-/* donde */
-.donde-grid{display:grid;gap:3rem}
-@media (min-width:860px){.donde-grid{grid-template-columns:1.3fr 1fr;gap:5rem;align-items:end}}
+/* ---------- lugar + dónde ---------- */
+.lugar-photo{height:clamp(18rem,62vh,40rem)}
+.lugar-photo img{object-position:45% 50%}
+.lugar-grid{display:grid;gap:var(--s48)}
+.lugar-grid p.t{color:var(--ink-2);margin-top:var(--s16);max-width:44ch}
+.street{display:block;font-family:var(--display);font-size:clamp(1.9rem,5vw,3.25rem);line-height:1.1;margin-top:var(--s32)}
 .address{font-style:normal}
-.address .street{font-family:var(--display);font-size:clamp(2.4rem,7vw,5rem);line-height:1;letter-spacing:-.03em;display:block}
-.address .barrio{display:block;margin-top:1rem;font-size:1.125rem;color:var(--ink-2)}
-.address .extra{display:block;margin-top:.35rem;font-size:.9375rem;color:var(--ink-2)}
-.horas{width:100%;border-collapse:collapse;font-size:1rem}
-.horas caption{text-align:left;font-weight:600;padding-bottom:.6rem;display:flex;gap:.4rem;align-items:center}
-.horas th,.horas td{padding:.8rem 0;border-top:1px solid #d9b5b5;text-align:left;font-weight:400}
+.address span{color:var(--ink-2)}
+.horas{width:100%;border-collapse:collapse}
+.horas caption{text-align:left;font-family:var(--display);font-size:1.5rem;padding-bottom:var(--s8)}
+.horas th,.horas td{padding:var(--s16) 0;border-top:1px solid #d4aab1;text-align:left;font-weight:400}
 .horas td{text-align:right;font-variant-numeric:tabular-nums}
-.horas tr:last-child td{color:var(--ink-2)}
-.donde-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.5rem}
+@media (min-width:860px){.lugar-grid{grid-template-columns:1.3fr 1fr;gap:var(--s96);align-items:end}}
 
-/* faq */
-.faq-grid{display:grid;gap:2rem}
-@media (min-width:860px){.faq-grid{grid-template-columns:1fr 1.6fr;gap:5rem}}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:56px;padding:1rem 0;cursor:pointer;list-style:none;font-family:var(--display);font-size:1.35rem;line-height:1.3}
+/* ---------- regalo ---------- */
+.regalo{background:var(--blush-2)}
+.regalo-grid{display:grid;gap:var(--s48);align-items:center}
+@media (min-width:860px){.regalo-grid{grid-template-columns:1fr 1fr;gap:var(--s96)}}
+.regalo p.t{color:var(--ink-2);max-width:40ch}
+.montos{display:flex;flex-wrap:wrap;gap:var(--s8);margin:var(--s24) 0 var(--s8);padding:0;list-style:none}
+.monto{min-height:48px;padding:0 var(--s24);border:1px solid var(--ink-2);border-radius:var(--r);background:transparent;color:var(--ink);font:inherit;font-weight:500;font-variant-numeric:tabular-nums;cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.monto:hover{border-color:var(--wine)}
+.monto[aria-pressed="true"]{background:var(--wine);border-color:var(--wine);color:var(--rose)}
+.vale{position:relative;max-width:24rem;width:100%;margin-inline:auto;background:var(--wine);color:var(--rose);padding:var(--s32) var(--s24) var(--s24);border-radius:var(--r);transform:rotate(-2deg);box-shadow:0 32px 48px -24px rgba(42,20,24,.55)}
+.vale::before,.vale::after{content:"";position:absolute;top:58%;width:24px;height:24px;border-radius:50%;background:var(--blush-2)}
+.vale::before{left:-12px}.vale::after{right:-12px}
+.vale-brand{display:flex;justify-content:space-between;align-items:baseline;font-size:.8125rem;color:var(--rose-2)}
+.vale-brand b{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--rose)}
+.vale-para{font-family:var(--display);font-size:2rem;line-height:1.15;margin-top:var(--s24)}
+.vale-foot{display:flex;justify-content:space-between;margin-top:var(--s24);padding-top:var(--s16);border-top:1.5px dashed var(--wine-line);font-size:.8125rem;color:var(--rose-2)}
+
+/* ---------- faq ---------- */
+.faq-grid{display:grid;gap:var(--s24)}
+@media (min-width:860px){.faq-grid{grid-template-columns:1fr 1.6fr;gap:var(--s96)}}
+.faq details+details{border-top:1px solid var(--wine-line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:var(--s16);min-height:56px;padding:var(--s16) 0;cursor:pointer;list-style:none;font-family:var(--display);font-size:1.4rem;line-height:1.25}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary .icon{transition:transform .35s var(--ease);color:var(--rose-2)}
-.faq details[open] summary .icon{transform:rotate(45deg);color:var(--pista)}
-.faq summary:hover{color:#fff1ef}
-.faq details p{color:var(--rose-2);padding-bottom:1.25rem;max-width:60ch}
+.faq details[open] summary .icon{transform:rotate(45deg)}
+.faq details p{color:var(--rose-2);padding-bottom:var(--s24);max-width:56ch}
 
-/* cierre */
-.cierre{text-align:center;padding-block:6rem}
-.cierre h2{font-size:clamp(2.6rem,9vw,6rem);max-width:14ch;margin-inline:auto;letter-spacing:-.035em}
-.cierre p{color:var(--rose-2);margin:1.25rem auto 0;max-width:40ch}
-.cierre .btn-wa{display:inline-flex;width:auto;padding-inline:1.75rem;margin-top:2rem;text-decoration:none}
+.faq-back{margin-top:var(--s24);color:var(--rose)}
 
-footer.pie{border-top:1px solid var(--line);padding-block:2rem 2.5rem;font-size:.8125rem;color:var(--rose-2)}
-footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 2rem}
+footer.pie{background:var(--wine-deep);color:var(--rose-2);padding-block:var(--s32) calc(var(--s96) + env(safe-area-inset-bottom));font-size:.8125rem}
+footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s8) var(--s32)}
 
-@media (max-width:479px){
-  .name{font-size:1.125rem}
-  .leader{min-width:.6rem}
-  .promo-photo{aspect-ratio:4/3}
-  .equipo{gap:2rem}
-  .persona figure{display:grid;grid-template-columns:38% 1fr;gap:1rem;align-items:start}
-  .persona h3{margin-top:0;font-size:1.5rem}
-  .persona p.bio{font-size:.875rem}
-}
+/* floating WhatsApp: only with a session, never over the session bar */
+.fab{position:fixed;right:var(--s16);bottom:calc(var(--s16) + env(safe-area-inset-bottom));z-index:40;display:inline-flex;align-items:center;gap:var(--s8);min-height:52px;padding:0 var(--s24) 0 var(--s16);border:0;border-radius:var(--r);background:var(--pista);color:var(--pista-ink);font:inherit;font-weight:700;font-size:.9375rem;cursor:pointer;box-shadow:0 8px 24px -8px rgba(20,8,6,.55);transition:transform .45s var(--ease),opacity .3s var(--ease)}
+.fab .icon{width:1.35em;height:1.35em;stroke-width:1.7}
+.fab:hover{background:#cdea9f}
+.fab.off{transform:translateY(140%);opacity:0;pointer-events:none;visibility:hidden}
+@media (min-width:960px){.fab{right:var(--s24);bottom:var(--s24)}}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;animation-delay:0s !important}
 }
@@ -302,247 +312,223 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9 10.5c.3 1.8 2.1 3.6 4.2 4.1l1-1.1 1.6.8"/><path d="M9 10.5l.9-1.3-.8-1.7"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13.5 6.5 19 12l-5.5 5.5"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
 </svg>
 
 <div class="demo" role="note">Sitio de demostración · negocio ficticio</div>
 
-<header class="wrap top">
-  <a class="brand" href="#inicio" aria-label="Jarilla, Estética y Bienestar, inicio"><b>Jarilla</b><span>Estética y Bienestar</span></a>
+<header class="hero" id="inicio">
+  <div class="hero-media" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 767px)" srcset="img/hero-m.jpg" width="540" height="700">
+      <img src="img/hero-poster.jpg" width="1280" height="720" alt="" fetchpriority="high">
+    </picture>
+    <video id="hero-video" muted loop playsinline preload="none" data-src="img/hero.mp4"></video>
+  </div>
+  <div class="top"><span></span><a class="top-cta" href="#carta">Reservar</a></div>
   <nav class="nav" aria-label="Secciones">
-    <a href="#carta">Carta</a>
-    <a href="#lugar">El lugar</a>
-    <a href="#equipo">Equipo</a>
-    <a href="#regalo">Regalos</a>
-    <a href="#donde">Dónde estamos</a>
+    <a href="#carta">Carta</a><a href="#equipo">Equipo</a><a href="#lugar">Dónde</a><a href="#regalo">Regalos</a>
   </nav>
-  <a class="top-cta" href="#carta">Reservar</a>
+  <div class="wrap hero-text">
+    <h1><span class="wordmark" id="wordmark">Jarilla</span><span class="hero-sub" style="display:block">Estética y bienestar · Cerro de las Rosas, Córdoba</span></h1>
+    <div class="hero-actions">
+      <a class="btn btn-rose" href="#carta">Ver la carta <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="tlink" href="#promo"><span>Combo de diciembre, <span class="num">$82.000</span></span></a>
+    </div>
+  </div>
 </header>
 
-<main id="inicio">
-  <div class="wrap hero">
-    <div class="hero-intro">
-      <h1>Estética y bienestar en el <em>Cerro de las Rosas,</em> Córdoba.</h1>
-      <p class="lede">Esta es nuestra carta de cabina. Tocá lo que quieras hacerte, mirá cuánto dura y cuánto sale, y reservá por WhatsApp.</p>
-      <div class="hero-photo tint">
-        <img src="img/facial-mascara.jpg" width="1600" height="1067" alt="Cosmetóloga aplicando con pincel una máscara facial a una clienta recostada en la camilla, con vincha blanca.">
+<main>
+  <section class="ritual pad-m" id="ritual" aria-labelledby="ritual-titulo">
+    <div class="wrap">
+      <h2 id="ritual-titulo" class="head"><span class="k">U</span>na limpieza facial, minuto a minuto.</h2>
+      <div class="ritual-grid">
+        <div class="ritual-stage" aria-hidden="true">
+          <div class="media" data-stage="0"><img src="img/ritual-limpieza.jpg" width="1280" height="720" loading="lazy" alt="" style="object-position:40% 50%"></div>
+          <div class="media" data-stage="1"><img src="img/facial-mascara.jpg" width="1600" height="1067" loading="lazy" alt="" style="object-position:55% 50%"></div>
+          <div class="media" data-stage="2"><img src="img/masaje-facial.jpg" width="1200" height="1715" loading="lazy" alt=""></div>
+          <div class="media" data-stage="3"><img src="img/despues-cafe.jpg" width="430" height="681" loading="lazy" alt=""></div>
+          <div class="ritual-meter num" id="meter-label">Minuto 0 de 60</div>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <div class="media step-img"><img src="img/ritual-limpieza.jpg" width="1280" height="720" loading="lazy" alt="Cosmetóloga aplicando gel limpiador en la frente de una clienta." style="object-position:40% 50%"></div>
+            <p class="step-time num">Minuto 0</p>
+            <h3>Charla y limpieza</h3>
+            <p class="t">Primero te preguntamos qué usás en casa.</p>
+          </li>
+          <li class="step">
+            <div class="media step-img"><img src="img/facial-mascara.jpg" width="1600" height="1067" loading="lazy" alt="Cosmetóloga aplicando con pincel una máscara facial." style="object-position:55% 50%"></div>
+            <p class="step-time num">Minuto 15</p>
+            <h3>Vapor y máscara</h3>
+            <p class="t">Extracción y la máscara que pide tu piel ese día.</p>
+          </li>
+          <li class="step">
+            <div class="media step-img"><img src="img/masaje-facial.jpg" width="1200" height="1715" loading="lazy" alt="Manos de la masajista sobre el rostro de una clienta recostada."></div>
+            <p class="step-time num">Minuto 40</p>
+            <h3>Masaje</h3>
+            <p class="t">Rostro, cuello y hombros con aceite de jarilla.</p>
+          </li>
+          <li class="step">
+            <div class="media step-img"><img src="img/despues-cafe.jpg" width="430" height="681" loading="lazy" alt="Clienta en bata tomando un café después del tratamiento."></div>
+            <p class="step-time num">Minuto 60</p>
+            <h3>Café en el patio</h3>
+            <p class="t">Sin apuro para irte.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="ritual-cta">
+        <button class="btn btn-wine" type="button" id="btn-limpieza">Sumar la limpieza · <span class="num">$50.000</span></button>
       </div>
     </div>
+  </section>
 
-    <section class="carta" id="carta" aria-labelledby="carta-titulo">
-      <div class="carta-head">
+  <section class="on-wine pad-l" id="carta" aria-labelledby="carta-titulo">
+    <div class="wrap">
+      <div class="carta-head head">
         <h2 id="carta-titulo">La carta</h2>
         <p>Precios de diciembre 2026</p>
       </div>
-
-      <div class="cat">
-        <h3 id="c-rostro">Rostro</h3>
-        <ul class="items" aria-labelledby="c-rostro">
-          <li><button class="item" type="button" aria-pressed="false" data-id="limpieza" data-name="Limpieza facial profunda" data-min="60" data-price="50000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Limpieza facial profunda</span><span class="leader" aria-hidden="true"></span><span class="price num">$50.000</span></span>
-            <span class="desc"><span>Vapor, extracción y máscara elegida según tu piel.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>60 min</span></span>
-          </button></li>
-          <li><button class="item" type="button" aria-pressed="false" data-id="peeling" data-name="Peeling enzimático suave" data-min="45" data-price="38000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Peeling enzimático suave</span><span class="leader" aria-hidden="true"></span><span class="price num">$38.000</span></span>
-            <span class="desc"><span>Exfoliación con enzimas de papaya. Sin descamación, volvés a tus cosas.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>45 min</span></span>
-          </button></li>
-          <li><button class="item" type="button" aria-pressed="false" data-id="cejas" data-name="Perfilado de cejas" data-min="30" data-price="16000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Perfilado de cejas</span><span class="leader" aria-hidden="true"></span><span class="price num">$16.000</span></span>
-            <span class="desc"><span>Con pinza e hilo, respetando la forma que ya tenés.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>30 min</span></span>
-          </button></li>
-        </ul>
-      </div>
-
-      <div class="cat">
-        <h3 id="c-cuerpo">Cuerpo</h3>
-        <ul class="items" aria-labelledby="c-cuerpo">
-          <li><button class="item" type="button" aria-pressed="false" data-id="masaje" data-name="Masaje descontracturante" data-min="50" data-price="45000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Masaje descontracturante</span><span class="leader" aria-hidden="true"></span><span class="price num">$45.000</span></span>
-            <span class="desc"><span>Espalda, cuello y hombros, con aceite tibio de jarilla y lavanda.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>50 min</span></span>
-          </button></li>
-          <li><button class="item" type="button" aria-pressed="false" data-id="relajante" data-name="Masaje relajante" data-min="80" data-price="62000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Masaje relajante</span><span class="leader" aria-hidden="true"></span><span class="price num">$62.000</span></span>
-            <span class="desc"><span>Cuerpo entero, ritmo lento, camilla térmica y piedras calientes.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>80 min</span></span>
-          </button></li>
-          <li><button class="item" type="button" aria-pressed="false" data-id="depi" data-name="Depilación definitiva, una zona" data-min="20" data-price="26000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Depilación definitiva</span><span class="leader" aria-hidden="true"></span><span class="price num">$26.000</span></span>
-            <span class="desc"><span>Láser diodo, precio por zona: axilas, bozo o media pierna.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>20 min</span></span>
-          </button></li>
-        </ul>
-      </div>
-
-      <div class="cat">
-        <h3 id="c-manos">Manos y pestañas</h3>
-        <ul class="items" aria-labelledby="c-manos">
-          <li><button class="item" type="button" aria-pressed="false" data-id="manos" data-name="Manos semipermanente" data-min="60" data-price="22000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Manos semipermanente</span><span class="leader" aria-hidden="true"></span><span class="price num">$22.000</span></span>
-            <span class="desc"><span>Limado, cutículas y esmalte del muestrario del mes.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>60 min</span></span>
-          </button></li>
-          <li><button class="item" type="button" aria-pressed="false" data-id="lifting" data-name="Lifting de pestañas" data-min="60" data-price="35000">
-            <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-            <span class="row"><span class="name">Lifting de pestañas</span><span class="leader" aria-hidden="true"></span><span class="price num">$35.000</span></span>
-            <span class="desc"><span>Con tinte incluido. Venís sin rímel y te vas sin necesitarlo.</span><span class="dur num"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>60 min</span></span>
-          </button></li>
-        </ul>
-      </div>
-
-      <label class="gift-opt"><input type="checkbox" id="regalo-check"> Es para regalar (armamos una tarjeta con su nombre)</label>
-
-      <div class="sesion" id="sesion" aria-live="polite">
-        <div class="sesion-line">
-          <span class="sesion-label">Tu sesión</span>
-          <span class="sesion-total" id="t-total" hidden><span class="t-dur num" id="t-dur">0 min</span><s class="num" id="t-old" hidden></s><span class="t-price num" id="t-price">$0</span></span>
-        </div>
-        <div class="sesion-picks" id="t-picks">Todavía no elegiste nada. Tocá un tratamiento.</div>
-        <button class="btn-wa" id="btn-wa" type="button" aria-disabled="true" aria-controls="wa">
-          <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Reservar por WhatsApp
-        </button>
-        <p class="hint" id="hint"></p>
-      </div>
-
-      <div class="wa" id="wa" hidden>
-        <div class="wa-chat">
-          <div class="bubble"><span id="wa-text"></span>
-            <div class="bubble-meta"><span id="wa-time">10:24</span><svg viewBox="0 0 18 12" aria-hidden="true"><path d="M1.5 6.5l3 3 6-7M7.5 9.5l.5.5 6-7.5"/></svg></div>
+      <div class="carta-grid">
+        <div class="carta-list">
+          <div class="cat">
+            <h3 id="c-rostro">Rostro</h3>
+            <ul class="items" aria-labelledby="c-rostro">
+              <li><button class="item" type="button" aria-pressed="false" data-id="limpieza" data-name="Limpieza facial profunda" data-min="60" data-price="50000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Limpieza facial profunda</span><span class="leader" aria-hidden="true"></span><span class="price num">$50.000</span></span>
+                <span class="desc"><span>Vapor, extracción y máscara.</span><span class="dur num">60 min</span></span>
+              </button></li>
+              <li><button class="item" type="button" aria-pressed="false" data-id="peeling" data-name="Peeling enzimático suave" data-min="45" data-price="38000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Peeling enzimático suave</span><span class="leader" aria-hidden="true"></span><span class="price num">$38.000</span></span>
+                <span class="desc"><span>Enzimas de papaya.</span><span class="dur num">45 min</span></span>
+              </button></li>
+              <li><button class="item" type="button" aria-pressed="false" data-id="cejas" data-name="Perfilado de cejas" data-min="30" data-price="16000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Perfilado de cejas</span><span class="leader" aria-hidden="true"></span><span class="price num">$16.000</span></span>
+                <span class="desc"><span>Pinza e hilo.</span><span class="dur num">30 min</span></span>
+              </button></li>
+            </ul>
           </div>
+          <div class="cat">
+            <h3 id="c-cuerpo">Cuerpo</h3>
+            <ul class="items" aria-labelledby="c-cuerpo">
+              <li><button class="item" type="button" aria-pressed="false" data-id="masaje" data-name="Masaje descontracturante" data-min="50" data-price="45000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Masaje descontracturante</span><span class="leader" aria-hidden="true"></span><span class="price num">$45.000</span></span>
+                <span class="desc"><span>Espalda, cuello y hombros.</span><span class="dur num">50 min</span></span>
+              </button></li>
+              <li><button class="item" type="button" aria-pressed="false" data-id="relajante" data-name="Masaje relajante" data-min="80" data-price="62000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Masaje relajante</span><span class="leader" aria-hidden="true"></span><span class="price num">$62.000</span></span>
+                <span class="desc"><span>Cuerpo entero, piedras calientes.</span><span class="dur num">80 min</span></span>
+              </button></li>
+              <li><button class="item" type="button" aria-pressed="false" data-id="depi" data-name="Depilación láser, una zona" data-min="20" data-price="26000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Depilación láser, una zona</span><span class="leader" aria-hidden="true"></span><span class="price num">$26.000</span></span>
+                <span class="desc"><span>Axilas, bozo o media pierna.</span><span class="dur num">20 min</span></span>
+              </button></li>
+            </ul>
+          </div>
+          <div class="cat">
+            <h3 id="c-manos">Manos y pestañas</h3>
+            <ul class="items" aria-labelledby="c-manos">
+              <li><button class="item" type="button" aria-pressed="false" data-id="manos" data-name="Manos semipermanente" data-min="60" data-price="22000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Manos semipermanente</span><span class="leader" aria-hidden="true"></span><span class="price num">$22.000</span></span>
+                <span class="desc"><span>Colores del mes.</span><span class="dur num">60 min</span></span>
+              </button></li>
+              <li><button class="item" type="button" aria-pressed="false" data-id="lifting" data-name="Lifting de pestañas" data-min="60" data-price="35000">
+                <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+                <span class="row"><span class="name">Lifting de pestañas</span><span class="leader" aria-hidden="true"></span><span class="price num">$35.000</span></span>
+                <span class="desc"><span>Con tinte.</span><span class="dur num">60 min</span></span>
+              </button></li>
+            </ul>
+          </div>
+          <label class="gift-opt"><input type="checkbox" id="regalo-check"> Es para regalar</label>
         </div>
-        <p class="wa-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>En tu sitio, este botón abre WhatsApp con este mensaje ya escrito.</span></p>
-      </div>
-    </section>
-  </div>
 
-  <section class="inv sec promo" id="promo" aria-labelledby="promo-titulo">
+        <aside class="carta-side" aria-label="Tu sesión">
+          <div class="sesion" id="sesion" aria-live="polite">
+            <div class="sesion-line">
+              <span class="sesion-label">Tu sesión</span>
+              <span class="sesion-total" id="t-total" hidden><span class="t-dur num" id="t-dur">0 min</span><s class="num" id="t-old" hidden></s><span class="t-price num" id="t-price">$0</span></span>
+            </div>
+            <div class="sesion-picks" id="t-picks">Elegí uno o más tratamientos.</div>
+            <button class="btn-wa" id="btn-wa" type="button" aria-disabled="true" aria-controls="wa">
+              <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Reservar por WhatsApp
+            </button>
+            <p class="hint" id="hint"></p>
+          </div>
+          <div class="wa" id="wa" hidden>
+            <div class="wa-chat">
+              <div class="bubble"><span id="wa-text"></span>
+                <div class="bubble-meta"><span id="wa-time">10:24</span><svg viewBox="0 0 18 12" aria-hidden="true"><path d="M1.5 6.5l3 3 6-7M7.5 9.5l.5.5 6-7.5"/></svg></div>
+              </div>
+            </div>
+            <p class="wa-note"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>En tu sitio, este botón abre WhatsApp con este mensaje ya escrito.</span></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo pad-s" id="promo" aria-labelledby="promo-titulo">
     <div class="wrap promo-grid">
-      <div>
-        <h2 id="promo-titulo">Cerrá el año sin nudos. <em>Limpieza facial y masaje, en una sola visita.</em></h2>
-        <div class="promo-price">
-          <strong class="num">$82.000</strong>
-          <span><s class="num">$95.000</s> · 1 h 50 · hasta el 31 de diciembre</span>
-        </div>
-        <div class="body-copy">
-          <p>Primero la espalda, después la cara: salís con la espalda descansada. Turnos de lunes a sábado, una persona por cabina.</p>
-        </div>
-        <button class="btn-ink" type="button" id="btn-combo">Sumar el combo a tu sesión <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      </div>
-      <div class="promo-photo tint">
-        <img src="img/masaje-facial.jpg" width="1200" height="1715" loading="lazy" alt="Manos de la masajista sobre el rostro de una clienta recostada, durante un masaje facial.">
+      <div class="media promo-photo"><img src="img/promo-espalda.jpg" width="1280" height="720" loading="lazy" alt="Manos de un masajista sobre la espalda de una persona recostada en la camilla."></div>
+      <div class="promo-card">
+        <h2 id="promo-titulo">Limpieza facial y masaje</h2>
+        <p class="promo-price num">$82.000</p>
+        <p class="promo-meta"><s class="num">$95.000</s> · 1 h 50 · hasta el 31 de diciembre</p>
+        <button class="btn btn-rose" type="button" id="btn-combo">Sumar el combo <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="lugar" aria-labelledby="lugar-titulo">
-    <div class="wrap lugar-grid">
-      <div class="lugar-big tint">
-        <img src="img/cabina.jpg" width="1600" height="1067" loading="lazy" alt="Cabina con camilla vestida de blanco, velas y un ventanal que da a un patio con árboles, con luz de tarde.">
-      </div>
-      <div class="lugar-text">
-        <h2 id="lugar-titulo">Una casa sobre Rafael Núñez, con patio.</h2>
-        <div class="body-copy">
-          <p>Dos cabinas con ventana al patio, donde un aguaribay da sombra toda la tarde. Atendemos solo con turno y a una persona por cabina: no hay sala de espera llena ni secador sonando al lado.</p>
-          <p>La música va bajita. Si preferís silencio, avisá y lo apagamos.</p>
-        </div>
-      </div>
-      <div class="lugar-small tint">
-        <img src="img/bata-cafe.jpg" width="1000" height="681" loading="lazy" alt="Clienta en bata y con toalla en el pelo tomando un café sentada en un sillón, después del tratamiento.">
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="equipo" aria-labelledby="equipo-titulo" style="padding-top:1rem">
+  <section class="pad-m" id="equipo" aria-labelledby="equipo-titulo">
     <div class="wrap">
-      <div class="equipo-head">
-        <h2 id="equipo-titulo">Somos tres. Te va a atender siempre la misma.</h2>
-        <p class="body-copy">Cada una tiene su cabina y su especialidad. Si volvés, volvés con quien ya conoce tu piel, tu espalda o tu color de esmalte.</p>
-      </div>
+      <h2 id="equipo-titulo"><span class="k">T</span>e atiende siempre la misma.</h2>
       <ul class="equipo">
         <li class="persona"><figure>
-          <div class="tint"><img src="img/equipo-carla.jpg" width="720" height="900" loading="lazy" alt="Retrato de Carla, sonriendo, sentada en el estudio con blusa clara."></div>
-          <figcaption><h3>Carla</h3><p class="rol">Cosmetóloga · rostro</p>
-          <p class="bio">Abrió Jarilla en 2019, después de diez años de cabina en el centro. Antes de tocarte la cara te pregunta qué usás en casa.</p></figcaption>
+          <div class="media"><img src="img/equipo-carla.jpg" width="720" height="900" loading="lazy" alt="Retrato de Carla, sonriendo, con blusa clara."></div>
+          <figcaption><h3>Carla</h3><p class="rol">Cosmetóloga · rostro</p><p class="bio">Abrió Jarilla en 2019.</p></figcaption>
         </figure></li>
         <li class="persona"><figure>
-          <div class="tint"><img src="img/equipo-flor.jpg" width="720" height="900" loading="lazy" alt="Retrato de Florencia, pelo rizado, sonriendo apoyada en una mesa de madera."></div>
-          <figcaption><h3>Flor</h3><p class="rol">Masoterapeuta · cuerpo</p>
-          <p class="bio">Masajes descontracturantes y relajantes. Si venís con la espalda dura de la compu, arrancá por ahí.</p></figcaption>
+          <div class="media"><img src="img/equipo-flor.jpg" width="720" height="900" loading="lazy" alt="Retrato de Florencia, pelo rizado, sonriendo."></div>
+          <figcaption><h3>Flor</h3><p class="rol">Masoterapeuta · cuerpo</p><p class="bio">La que encuentra el nudo que tenés desde marzo.</p></figcaption>
         </figure></li>
         <li class="persona"><figure>
-          <div class="tint"><img src="img/equipo-meli.jpg" width="720" height="900" loading="lazy" alt="Retrato de Melina, pelo colorado largo, con suéter oscuro."></div>
-          <figcaption><h3>Meli</h3><p class="rol">Manos, pestañas y cejas</p>
-          <p class="bio">Prolija hasta la obsesión. Cada mes trae colores nuevos al muestrario.</p></figcaption>
+          <div class="media"><img src="img/equipo-meli.jpg" width="720" height="900" loading="lazy" alt="Retrato de Melina, pelo colorado largo, con suéter oscuro."></div>
+          <figcaption><h3>Meli</h3><p class="rol">Manos, pestañas y cejas</p><p class="bio">Trae colores nuevos cada mes.</p></figcaption>
         </figure></li>
       </ul>
     </div>
   </section>
 
-  <section class="inv sec" id="voces" aria-labelledby="voces-titulo">
+  <section class="on-wine pad-l voz" id="voces" aria-label="Testimonio">
     <div class="wrap">
-      <h2 id="voces-titulo" class="voces-title">Lo que nos dicen a la salida.</h2>
-      <div class="voces">
-        <blockquote>
-          <p>“Fui por una limpieza y salí sabiendo qué hacer con mi piel en casa, sin que me quisieran vender nada.”</p>
-          <footer><b>Lucía</b>, Urca</footer>
-        </blockquote>
-        <blockquote>
-          <p>“La Flor me encontró un nudo en el hombro que tenía desde marzo. Ahora tengo turno fijo los jueves.”</p>
-          <footer><b>Marisa</b>, Villa Belgrano</footer>
-        </blockquote>
-        <blockquote>
-          <p>“Llegué a las seis y a las seis me estaban atendiendo. Eso solo ya vale el viaje.”</p>
-          <footer><b>Jimena</b>, Alta Córdoba</footer>
-        </blockquote>
-      </div>
+      <blockquote>
+        <p>“Fui por una limpieza y salí sabiendo qué hacer con mi piel en casa.”</p>
+        <footer><b>Lucía</b>, Urca</footer>
+      </blockquote>
+      <p class="note">Testimonio de ejemplo para la demostración.</p>
     </div>
   </section>
 
-  <section class="sec" id="regalo" aria-labelledby="regalo-titulo">
-    <div class="wrap regalo-grid">
+  <section id="lugar" aria-labelledby="lugar-titulo">
+    <div class="media lugar-photo"><img src="img/cabina.jpg" width="1600" height="1067" loading="lazy" alt="Cabina con camilla vestida de blanco, velas y un ventanal que da a un patio con árboles."></div>
+    <div class="wrap lugar-grid pad-s">
       <div>
-        <h2 id="regalo-titulo">Regalá una sesión.</h2>
-        <div class="body-copy" style="margin-top:1.25rem">
-          <p>Elegí tratamientos de la carta o un monto fijo. Armamos una tarjeta con el nombre de quien la recibe y te la mandamos por WhatsApp, o la pasás a buscar impresa en sobre.</p>
-          <p>Vale tres meses y se puede usar en cualquier cabina.</p>
-        </div>
-        <ul class="montos" aria-label="Tarjeta por monto fijo">
-          <li><button class="monto" type="button" aria-pressed="false" data-monto="30000">$30.000</button></li><li><button class="monto" type="button" aria-pressed="false" data-monto="50000">$50.000</button></li><li><button class="monto" type="button" aria-pressed="false" data-monto="80000">$80.000</button></li>
-        </ul>
-        <a class="link-cta" href="#carta" id="btn-regalo">Armar un regalo en la carta <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="vale" aria-hidden="true">
-        <div class="vale-brand"><b>Jarilla</b><span>Tarjeta de regalo</span></div>
-        <p class="vale-para">Para Sofi, de parte de Caro.</p>
-        <p class="vale-items">Masaje descontracturante · Manos semipermanente</p>
-        <div class="vale-foot"><span>Válida hasta marzo 2027</span><span class="num">N.º 0148</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="inv sec" id="donde" aria-labelledby="donde-titulo">
-    <div class="wrap donde-grid">
-      <div>
-        <h2 id="donde-titulo" class="sr">Dónde estamos y horarios</h2>
-        <address class="address">
-          <span class="street">Av. Rafael Núñez al 4700</span>
-          <span class="barrio">Cerro de las Rosas, Córdoba</span>
-          <span class="extra">Una casa con patio, a media cuadra de la avenida. Estacionamiento en la calle.</span>
-        </address>
-        <div class="donde-links">
-          <a class="link-cta" href="#carta">Pedir turno <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
+        <h2 id="lugar-titulo"><span class="k">U</span>na casa con patio sobre Rafael Núñez.</h2>
+        <p class="t">Dos cabinas con ventana al patio y una persona por vez. Si preferís silencio, apagamos la música.</p>
+        <address class="address"><span class="street">Av. Rafael Núñez <span style="white-space:nowrap;color:inherit">al 4700</span></span><span>Cerro de las Rosas, Córdoba. Estacionamiento en la calle.</span></address>
       </div>
       <table class="horas">
-        <caption><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Horarios</caption>
+        <caption>Horarios</caption>
         <tbody>
           <tr><th scope="row">Lunes a viernes</th><td>9 a 20 h</td></tr>
           <tr><th scope="row">Sábados</th><td>9 a 14 h</td></tr>
@@ -552,48 +538,71 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
     </div>
   </section>
 
-  <section class="sec faq" id="faq" aria-labelledby="faq-titulo">
-    <div class="wrap faq-grid">
-      <h2 id="faq-titulo">Antes de venir.</h2>
+  <section class="regalo pad-m" id="regalo" aria-labelledby="regalo-titulo">
+    <div class="wrap regalo-grid">
       <div>
-        <details>
-          <summary>¿Tengo que dejar seña?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>Solo para turnos de más de una hora: pedimos el 30% por transferencia. Si avisás con 24 horas, pasamos el turno a otro día y la seña queda.</p>
-        </details>
-        <details>
-          <summary>¿Cómo puedo pagar?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>Efectivo, transferencia, débito o crédito. Pagando en efectivo o por transferencia tenés 10% de descuento.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa si llego tarde?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>Te esperamos 15 minutos. Después hacemos lo que entre en el tiempo que queda, para no atrasar a quien viene después. Si sabés que no llegás, escribinos y lo reprogramamos.</p>
-        </details>
-        <details>
-          <summary>¿Cuántas sesiones de depilación definitiva voy a necesitar?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>Depende del vello y de la piel de cada persona, así que no te prometemos un número. En la primera visita hacemos una prueba en una zona chica y te contamos qué esperar.</p>
-        </details>
+        <h2 id="regalo-titulo" class="head">Regalá una sesión.</h2>
+        <p class="t">Un monto fijo o tratamientos de la carta. Vale tres meses.</p>
+        <ul class="montos" aria-label="Tarjeta por monto fijo">
+          <li><button class="monto" type="button" aria-pressed="false" data-monto="30000">$30.000</button></li><li><button class="monto" type="button" aria-pressed="false" data-monto="50000">$50.000</button></li><li><button class="monto" type="button" aria-pressed="false" data-monto="80000">$80.000</button></li>
+        </ul>
+        <a class="tlink" href="#carta" id="btn-regalo">Armarla desde la carta</a>
+      </div>
+      <div class="vale" aria-hidden="true">
+        <div class="vale-brand"><b>Jarilla</b><span>Tarjeta de regalo</span></div>
+        <p class="vale-para">Para Sofi, de parte de Caro.</p>
+        <div class="vale-foot"><span>Válida hasta marzo 2027</span><span class="num">N.º 0148</span></div>
       </div>
     </div>
   </section>
 
-  <section class="cierre" aria-labelledby="cierre-titulo">
-    <div class="wrap">
-      <h2 id="cierre-titulo">Elegí de la carta. Nosotras ponemos la cabina.</h2>
-      <p>Armá tu sesión, mirá el total y mandanos el mensaje. Contestamos en el día, de lunes a sábado.</p>
-      <a class="btn-wa" href="#carta"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Armar mi sesión</a>
+  <section class="on-wine pad-s faq" id="faq" aria-labelledby="faq-titulo">
+    <div class="wrap faq-grid">
+      <h2 id="faq-titulo">Antes de venir.</h2>
+      <div>
+        <details>
+          <summary>¿Hay que dejar seña?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Sí, el 30% en turnos de más de una hora. Si avisás con 24 h, la pasamos a otro día.</p>
+        </details>
+        <details>
+          <summary>¿Cómo se paga?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Efectivo, transferencia, débito o crédito. En efectivo o transferencia, 10% menos.</p>
+        </details>
+        <details>
+          <summary>¿Y si llego tarde?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Te esperamos 15 minutos; después hacemos lo que entre en el turno.</p>
+        </details>
+        <details>
+          <summary>¿Cuántas sesiones de láser voy a necesitar?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Depende de tu piel y tu vello. En la primera visita hacemos una prueba y te contamos.</p>
+        </details>
+        <p class="faq-back"><a class="tlink" href="#carta">Volver a la carta</a></p>
+      </div>
     </div>
   </section>
+
 </main>
 
 <footer class="pie">
   <div class="wrap">
-    <span>Jarilla · Estética y Bienestar · Av. Rafael Núñez al 4700, Córdoba</span>
-    <span>Sitio de demostración: Jarilla es un negocio ficticio. Fotos de Unsplash.</span>
+    <span>Jarilla · Av. Rafael Núñez al 4700, Córdoba · Lunes a sábado</span>
+    <span>Sitio de demostración: Jarilla es un negocio ficticio. Fotos de Unsplash, video y cuadros de Mixkit.</span>
   </div>
 </footer>
 
+<button class="fab off" id="fab" type="button" aria-label="WhatsApp: ver el mensaje de tu reserva"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</button>
+
 <script>
+/* Core: works without any library. */
 (function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var q = new URLSearchParams(location.search);
+  window.JAR = {reduce: reduce, shot: q.get('shot')};
+
+  function goTo(el, block, instant){
+    el.scrollIntoView({behavior: (reduce || instant) ? 'instant' : 'smooth', block: block || 'start'});
+  }
+
   var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
   var picked = [];
   var btn = document.getElementById('btn-wa');
@@ -605,9 +614,9 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
   var tOld = document.getElementById('t-old');
   var tPicks = document.getElementById('t-picks');
   var gift = document.getElementById('regalo-check');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var shownPrice = 0;
-  var monto = 0;
+  var carta = document.getElementById('carta');
+  var fab = document.getElementById('fab');
+  var shownPrice = 0, monto = 0, animOff = reduce, sideIn = false;
   var montos = Array.prototype.slice.call(document.querySelectorAll('.monto'));
   var tTotal = document.getElementById('t-total');
   var COMBO = 13000;
@@ -629,14 +638,13 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
 
   function animatePrice(to){
     var from = shownPrice; shownPrice = to;
-    if (reduce || from === to){ tPrice.textContent = money(to); return; }
+    if (animOff || from === to){ tPrice.textContent = money(to); return; }
     var start = performance.now(), d = 520;
     tPrice.classList.remove('bump'); void tPrice.offsetWidth; tPrice.classList.add('bump');
     (function step(now){
       var p = Math.min(1, (now - start)/d);
       var e = p === 1 ? 1 : 1 - Math.pow(2, -10*p);
-      var v = Math.round((from + (to - from)*e)/100)*100;
-      tPrice.textContent = money(v);
+      tPrice.textContent = money(Math.round((from + (to - from)*e)/100)*100);
       if (p < 1) requestAnimationFrame(step);
     })(start);
   }
@@ -649,6 +657,8 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
     return '¡Hola! Quiero reservar: ' + names + ' (' + detail + '). ¿Qué días tienen disponibles?';
   }
 
+  function updFab(){ fab.classList.toggle('off', !(picked.length || monto) || sideIn); }
+
   function render(){
     var t = totals();
     montos.forEach(function(m){ m.setAttribute('aria-pressed', +m.dataset.monto === monto ? 'true' : 'false'); });
@@ -659,18 +669,17 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
     if (t.combo && !monto){ tOld.hidden = false; tOld.textContent = money(t.full); } else { tOld.hidden = true; }
     if (monto){
       tPicks.textContent = 'Tarjeta de regalo por ' + money(monto);
-      btn.setAttribute('aria-disabled','false');
-      hint.textContent = '';
+      btn.setAttribute('aria-disabled','false'); hint.textContent = '';
     } else if (!picked.length){
-      tPicks.textContent = 'Todavía no elegiste nada. Tocá un tratamiento.';
+      tPicks.textContent = 'Elegí uno o más tratamientos.';
       btn.setAttribute('aria-disabled','true');
       if (!wa.hidden){ wa.hidden = true; wa.classList.remove('open'); }
     } else {
-      tPicks.textContent = picked.map(function(b){ return b.dataset.name; }).join(' · ') + (t.combo ? ' · combo aplicado' : '');
-      btn.setAttribute('aria-disabled','false');
-      hint.textContent = '';
+      tPicks.textContent = picked.map(function(b){ return b.dataset.name; }).join(' + ') + (t.combo ? ' (combo)' : '');
+      btn.setAttribute('aria-disabled','false'); hint.textContent = '';
     }
     if (!wa.hidden) waText.textContent = message(t);
+    updFab();
   }
 
   function toggle(b, force){
@@ -681,9 +690,15 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
     if (!on && i > -1) picked.splice(i, 1);
   }
 
-  items.forEach(function(b){
-    b.addEventListener('click', function(){ monto = 0; toggle(b); render(); });
-  });
+  function openWa(){
+    var now = new Date();
+    document.getElementById('wa-time').textContent = now.getHours() + ':' + ('0' + now.getMinutes()).slice(-2);
+    waText.textContent = message(totals());
+    wa.hidden = false;
+    wa.classList.remove('open'); void wa.offsetWidth; wa.classList.add('open');
+  }
+
+  items.forEach(function(b){ b.addEventListener('click', function(){ monto = 0; toggle(b); render(); }); });
   gift.addEventListener('change', function(){ if (!gift.checked) monto = 0; render(); });
   montos.forEach(function(m){
     m.addEventListener('click', function(){
@@ -692,44 +707,127 @@ footer.pie .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.
       if (monto){
         gift.checked = true;
         picked.slice().forEach(function(b){ toggle(b, false); });
-        render();
-        document.getElementById('carta').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+        render(); goTo(carta);
       } else { render(); }
     });
   });
 
   btn.addEventListener('click', function(){
     if (btn.getAttribute('aria-disabled') === 'true'){
-      hint.textContent = 'Primero elegí al menos un tratamiento de la carta.';
+      hint.textContent = 'Primero elegí un tratamiento.';
       items[0].focus();
       return;
     }
-    var now = new Date();
-    document.getElementById('wa-time').textContent = now.getHours() + ':' + ('0' + now.getMinutes()).slice(-2);
-    waText.textContent = message(totals());
-    wa.hidden = false;
-    wa.classList.remove('open'); void wa.offsetWidth; wa.classList.add('open');
-    wa.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'nearest'});
+    openWa(); goTo(wa, 'nearest');
   });
 
-  document.getElementById('btn-combo').addEventListener('click', function(){
-    monto = 0; toggle(byId('limpieza'), true); toggle(byId('masaje'), true); render();
-    document.getElementById('carta').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
-    setTimeout(function(){ byId('limpieza').focus({preventScroll:true}); }, reduce ? 0 : 600);
-  });
-  document.getElementById('btn-regalo').addEventListener('click', function(){
-    gift.checked = true; render();
-  });
+  function addAndGo(ids){
+    monto = 0;
+    ids.forEach(function(id){ toggle(byId(id), true); });
+    render(); goTo(carta);
+    setTimeout(function(){ byId(ids[0]).focus({preventScroll:true}); }, reduce ? 0 : 900);
+  }
+  document.getElementById('btn-combo').addEventListener('click', function(){ addAndGo(['limpieza','masaje']); });
+  document.getElementById('btn-limpieza').addEventListener('click', function(){ addAndGo(['limpieza']); });
+  document.getElementById('btn-regalo').addEventListener('click', function(){ gift.checked = true; render(); });
+
+  fab.addEventListener('click', function(){ openWa(); goTo(wa, 'nearest'); });
+  var sesionEl = document.getElementById('sesion'), ticking = false;
+  function checkSide(){ ticking = false; var r = sesionEl.getBoundingClientRect(); sideIn = r.bottom > 0 && r.top < window.innerHeight; updFab(); }
+  window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(checkSide); } }, {passive: true});
+  window.addEventListener('resize', checkSide);
+  checkSide();
+
+  /* Hero entrance: the wordmark rises letter by letter (CSS does the motion). */
+  var wm = document.getElementById('wordmark');
+  if (!reduce){
+    var letters = wm.textContent.split('');
+    wm.setAttribute('aria-hidden', 'true');
+    wm.parentNode.setAttribute('aria-label', 'Jarilla, estética y bienestar en Cerro de las Rosas, Córdoba');
+    wm.textContent = '';
+    letters.forEach(function(c, i){ var sp = document.createElement('span'); sp.className = 'ch'; sp.style.setProperty('--i', i); sp.textContent = c; wm.appendChild(sp); });
+    wm.classList.add('split');
+  }
 
   render();
-  var q = new URLSearchParams(location.search);
   if (q.get('sesion')){
-    if (q.get('ver') === '1') reduce = true;
+    if (q.get('ver') === '1') animOff = true;
     q.get('sesion').split(',').forEach(function(id){ var b = byId(id); if (b) toggle(b, true); });
     render();
-    if (q.get('ver') === '1'){ wa.hidden = false; waText.textContent = message(totals()); }
+    if (q.get('ver') === '1'){
+      wa.hidden = false; waText.textContent = message(totals());
+      /* A shared link with a ready session opens on the carta, not on the hero. */
+      if (!q.get('shot')){
+        var narrow = window.innerWidth < 960;
+        var jump = function(){ goTo(narrow ? wa : carta, narrow ? 'center' : 'start', true); };
+        if (document.readyState === 'complete') jump(); else window.addEventListener('load', function(){ setTimeout(jump, 60); }, {once:true});
+      }
+    }
+  }
+
+  /* Hero video: tablet/desktop only, after first paint, never with reduced motion or data saver. */
+  var v = document.getElementById('hero-video');
+  var save = navigator.connection && navigator.connection.saveData;
+  if (!reduce && !save && !q.get('shot') && window.matchMedia('(min-width: 768px)').matches){
+    var startVideo = function(){
+      v.src = v.dataset.src;
+      v.addEventListener('playing', function(){ v.classList.add('on'); }, {once:true});
+      var p = v.play(); if (p && p.catch) p.catch(function(){});
+      if ('IntersectionObserver' in window){
+        new IntersectionObserver(function(e){ if (e[0].isIntersecting){ var r = v.play(); if (r && r.catch) r.catch(function(){}); } else v.pause(); }).observe(v);
+      }
+      document.addEventListener('visibilitychange', function(){ if (document.hidden) v.pause(); });
+    };
+    var later = function(){ setTimeout(startVideo, 400); };
+    if (document.readyState === 'complete') later(); else window.addEventListener('load', later, {once:true});
   }
 })();
+</script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script>
+/* Second (and last) motion moment: the ritual sequence on desktop. */
+document.addEventListener('DOMContentLoaded', function(){
+  var J = window.JAR;
+  function shotJump(){
+    var el = document.getElementById(J.shot);
+    if (!el) return;
+    if (window.gsap){ gsap.globalTimeline.timeScale(12); gsap.ticker.lagSmoothing(0); }
+    window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 32 + (+(new URLSearchParams(location.search).get('dy')) || 0), behavior: 'instant'});
+    if (window.ScrollTrigger) setTimeout(function(){ ScrollTrigger.refresh(); ScrollTrigger.update(); }, 50);
+  }
+  if (J.reduce || !window.gsap || !window.ScrollTrigger) { if (J.shot) shotJump(); return; }
+  var gsap = window.gsap, ST = window.ScrollTrigger;
+  gsap.registerPlugin(ST);
+  var EASE = 'expo.out';
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 960px)', function(){
+    var sec = document.getElementById('ritual');
+    sec.classList.add('is-staged');
+    var stages = gsap.utils.toArray('.ritual-stage .media');
+    var steps = gsap.utils.toArray('.step');
+    var label = document.getElementById('meter-label');
+    var mins = [0, 15, 40, 60];
+    stages.forEach(function(s, i){ s.querySelector('img').loading = 'eager'; if (i) gsap.set(s, {clipPath: 'inset(100% 0% 0% 0%)'}); });
+    function show(i){
+      steps.forEach(function(s, k){ s.classList.toggle('on', k === i); });
+      stages.forEach(function(s, k){
+        if (k === 0) return;
+        gsap.to(s, {clipPath: k <= i ? 'inset(0% 0% 0% 0%)' : 'inset(100% 0% 0% 0%)', duration: 1.1, ease: 'expo.inOut', overwrite: true});
+      });
+      label.textContent = 'Minuto ' + mins[i] + ' de 60';
+    }
+    steps.forEach(function(s, i){
+      ST.create({trigger: s, start: 'top 55%', end: 'bottom 55%', onToggle: function(self){ if (self.isActive) show(i); }});
+    });
+    show(0);
+    ST.refresh();
+    return function(){ sec.classList.remove('is-staged'); steps.forEach(function(s){ s.classList.remove('on'); }); gsap.set(stages, {clearProps: 'clipPath'}); };
+  });
+
+  if (J.shot) shotJump();
+});
 </script>
 </body>
 </html>
