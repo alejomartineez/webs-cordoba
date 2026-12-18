@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Suquía Entrenamiento · Funcional y fuerza en Alta Córdoba</title>
+<meta name="description" content="Estudio de entrenamiento funcional y fuerza en Alta Córdoba. Grupos chicos, profes que te corrigen y tu primera clase gratis. Mirá la grilla y reservá.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Suquía Entrenamiento · Funcional y fuerza en Alta Córdoba">
+<meta property="og:description" content="Grupos chicos, profes que te corrigen y tu primera clase gratis. Elegí un horario en la grilla y reservá.">
+<meta property="og:image" content="img/clase.jpg">
+<meta name="theme-color" content="#2140CC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cancha:#2140CC;          /* cobalto: el piso pintado */
+  --cancha-oscura:#1A33A8;   /* la llave / zona pintada */
+  --tiza:#F5F2EA;            /* líneas y texto */
+  --tiza-suave:rgba(245,242,234,.82);
+  --tiza-linea:rgba(245,242,234,.34);
+  --tinta:#0B1A63;           /* azul noche para texto sobre naranja */
+  --naranja:#FF5B2E;
+  --line:2px;
+  --side:clamp(14px,4vw,56px);
+  --wide:"Archivo",system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:44px;scrollbar-color:var(--tiza) var(--cancha-oscura);scrollbar-width:thin;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+::-webkit-scrollbar{width:12px}
+::-webkit-scrollbar-track{background:var(--cancha-oscura)}
+::-webkit-scrollbar-thumb{background:var(--tiza);border:3px solid var(--cancha-oscura);border-radius:8px}
+::selection{background:var(--naranja);color:var(--tinta)}
+body{
+  margin:0;background:var(--cancha);color:var(--tiza);
+  font-family:var(--wide);font-stretch:100%;font-weight:400;
+  font-size:1.0625rem;line-height:1.55;caret-color:var(--naranja);
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+a:hover{text-decoration-thickness:2.5px}
+:focus-visible{outline:3px solid var(--tiza);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-stretch:125%;font-weight:850;letter-spacing:-.02em;line-height:1;margin:0;text-wrap:balance}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- franja de demo ---------- */
+.demo{
+  position:sticky;top:0;z-index:100;
+  margin:0;background:var(--tinta);color:var(--tiza-suave);
+  font-size:.78rem;letter-spacing:.02em;text-align:center;padding:.4rem 1rem;
+}
+
+/* ---------- la cancha: líneas laterales que recorren todo ---------- */
+.cancha{
+  position:relative;margin:0 var(--side);
+  border-left:var(--line) solid var(--tiza);border-right:var(--line) solid var(--tiza);
+}
+.franja{position:relative;border-top:var(--line) solid var(--tiza);padding:clamp(56px,9vw,120px) clamp(18px,5vw,72px)}
+.contenido{max-width:1180px;margin:0 auto}
+
+/* ---------- header ---------- */
+.top{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:14px clamp(18px,5vw,72px);
+}
+.marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-height:44px}
+.marca svg{flex:none}
+.marca b{font-stretch:125%;font-weight:900;font-size:1.15rem;letter-spacing:-.01em;line-height:1}
+.marca span{display:block;font-size:.72rem;letter-spacing:.04em;color:var(--tiza-suave);line-height:1.2;margin-top:2px}
+.top nav{display:flex;align-items:center;gap:clamp(.8rem,2vw,1.8rem);font-size:.95rem}
+.top nav a.link{text-decoration:none;padding:.6rem 0}
+.top nav a.link:hover{text-decoration:underline}
+.btn-chico{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;
+  border:var(--line) solid var(--tiza);border-radius:999px;text-decoration:none;font-weight:700;
+  transition:background .2s,color .2s;
+}
+.btn-chico:hover{background:var(--tiza);color:var(--cancha)}
+@media (max-width:820px){.top nav a.link{display:none}}
+
+/* ---------- hero + grilla ---------- */
+.hero{padding-top:clamp(28px,5vw,72px);padding-bottom:clamp(40px,6vw,88px);overflow:hidden}
+.trazos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.trazos path,.trazos circle,.trazos line{fill:none;stroke:var(--tiza);stroke-width:2;vector-effect:non-scaling-stroke}
+.trazos .tenue{stroke:var(--tiza-linea)}
+.dibuja{stroke-dasharray:1;stroke-dashoffset:0;animation:trazo 1.6s var(--ease) both}
+.dibuja.d2{animation-delay:.25s}.dibuja.d3{animation-delay:.45s}
+@keyframes trazo{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.dibuja{animation:none}}
+
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media (min-width:980px){.hero-grid{align-items:center}}
+@media (min-width:980px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.hero h1{font-size:clamp(2rem,5vw,4.2rem);letter-spacing:-.035em;line-height:.96}
+.hero h1 em{font-style:normal;display:block;color:var(--tiza)}
+.bajada{margin-top:1.2rem;max-width:34ch;font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--tiza-suave)}
+.datos-hero{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-size:.95rem}
+.datos-hero span{display:inline-flex;align-items:center;gap:.45rem}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:640px){.datos-hero{display:none}.bajada{margin-top:.7rem}.bajada .mas-texto{display:none}.hero h1{font-size:1.72rem;font-stretch:115%;line-height:1}.hero{padding-top:22px}.hero-grid{gap:20px}.grilla-cab{padding:12px 14px 10px}}
+
+/* la grilla: tablero del club */
+.grilla{
+  position:relative;background:var(--cancha-oscura);
+  border:var(--line) solid var(--tiza);border-radius:4px;
+}
+.grilla-cab{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:16px 18px 12px}
+.grilla-cab h2{font-size:1.35rem;letter-spacing:-.01em;white-space:nowrap}
+.grilla-cab p{font-size:.85rem;color:var(--tiza-suave);text-align:right}
+.dias{position:relative;display:grid;grid-template-columns:repeat(6,1fr);border-top:var(--line) solid var(--tiza);border-bottom:var(--line) solid var(--tiza)}
+@media (max-width:979px){.dias::after{content:"";position:absolute;left:-100vw;right:-100vw;bottom:calc(-1 * var(--line));border-top:var(--line) solid var(--tiza);z-index:-1;pointer-events:none}}
+.dia{
+  appearance:none;border:0;background:transparent;color:var(--tiza);font:inherit;cursor:pointer;
+  min-height:60px;padding:8px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  position:relative;transition:background .2s;
+}
+.dia+.dia{border-left:1px solid var(--tiza-linea)}
+.dia b{font-stretch:125%;font-weight:800;font-size:.95rem;line-height:1}
+.dia small{font-size:.75rem;color:var(--tiza-suave);line-height:1}
+.dia:hover{background:rgba(245,242,234,.08)}
+.dia[aria-selected="true"]{background:var(--tiza);color:var(--cancha)}
+.dia[aria-selected="true"] small{color:var(--cancha)}
+.dia .hoy{position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--naranja)}
+.dia:focus-visible{outline-offset:-5px}
+.dia[aria-selected="true"]:focus-visible{outline-color:var(--cancha)}
+.clases{list-style:none;margin:0;padding:0;min-height:330px}
+.clases.entra li{animation:entra .45s var(--ease) both}
+.clases.entra li:nth-child(2){animation-delay:.04s}.clases.entra li:nth-child(3){animation-delay:.08s}
+.clases.entra li:nth-child(4){animation-delay:.12s}.clases.entra li:nth-child(5){animation-delay:.16s}
+.clases.entra li:nth-child(6){animation-delay:.2s}.clases.entra li:nth-child(7){animation-delay:.24s}
+@keyframes entra{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.clases.entra li{animation:none}}
+.clases li+li{border-top:1px solid var(--tiza-linea)}
+.clase{
+  appearance:none;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;
+  width:100%;min-height:58px;display:grid;grid-template-columns:4.4rem minmax(0,1fr) auto 26px;align-items:center;gap:.4rem .9rem;
+  padding:10px 18px;transition:background .18s,color .18s;
+}
+.clase .hora{font-stretch:125%;font-weight:800;font-size:1.15rem;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.clase .que{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.clase .que b{font-weight:700}
+.clase .que span{font-size:.85rem;color:var(--tiza-suave)}
+.clase .lugares{font-size:.82rem;color:var(--tiza-suave);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.clase .lugares.pocos{color:var(--tiza);font-weight:700}
+.clase .marca-sel{width:22px;height:22px;border-radius:50%;border:var(--line) solid var(--tiza-linea);display:grid;place-items:center;transition:border-color .18s,background .18s}
+.clase .marca-sel svg{width:13px;height:13px;stroke:var(--tinta);stroke-width:3;fill:none;opacity:0;transform:scale(.6);transition:opacity .18s,transform .25s var(--ease)}
+.clase:hover:not([aria-disabled="true"]){background:rgba(245,242,234,.08)}
+.clase:hover:not([aria-disabled="true"]) .marca-sel{border-color:var(--tiza)}
+.clase[aria-checked="true"]{background:var(--tiza);color:var(--cancha)}
+.clase[aria-checked="true"]:hover{background:var(--tiza)}
+.clase[aria-checked="true"] .que span,.clase[aria-checked="true"] .lugares{color:var(--cancha)}
+.clase[aria-checked="true"] .marca-sel{background:var(--naranja);border-color:var(--naranja)}
+.clase[aria-checked="true"] .marca-sel svg{opacity:1;transform:none}
+.clase[aria-disabled="true"]{cursor:not-allowed}
+.clase[aria-disabled="true"] .hora,.clase[aria-disabled="true"] .que{opacity:.5}
+.clase[aria-disabled="true"] .hora{text-decoration:line-through;text-decoration-thickness:2px}
+.clase[aria-disabled="true"] .marca-sel{border-style:dashed;opacity:.5}
+.clase:focus-visible{outline-offset:-5px}
+.clase[aria-checked="true"]:focus-visible{outline-color:var(--cancha)}
+@media (max-width:480px){
+  .clase{grid-template-columns:3.9rem auto minmax(0,1fr) 24px;gap:0 .5rem;padding:9px 14px;min-height:56px}
+  .clase .hora{grid-row:1 / span 2;font-size:1.05rem}
+  .clase .que{display:contents}
+  .clase .que b{grid-column:2 / 4;grid-row:1}
+  .clase .que span{grid-column:2;grid-row:2}
+  .clase .lugares{grid-column:3;grid-row:2;text-align:left;font-size:.85rem}
+  .clase .lugares::before{content:"· "}
+  .clase .marca-sel{grid-column:4;grid-row:1 / span 2}
+  .btn{font-stretch:100%;font-size:1rem;padding:0 1rem}
+  .grilla-pie .btn .ico{display:none}
+}
+.grilla-pie{border-top:var(--line) solid var(--tiza);padding:16px 18px 18px;background:var(--cancha-oscura)}
+@media (max-width:979px){.grilla-pie{position:sticky;bottom:0;z-index:2;padding:12px 14px 14px}.elegida{margin-bottom:8px}}
+.elegida{font-size:.92rem;color:var(--tiza-suave);min-height:1.5em;margin-bottom:12px}
+.elegida b{color:var(--tiza)}
+.btn{
+  appearance:none;font:inherit;cursor:pointer;width:100%;min-height:58px;border-radius:999px;
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:0 1.4rem;
+  font-weight:800;font-stretch:112%;font-size:1.05rem;text-decoration:none;text-align:center;line-height:1.2;
+  background:var(--naranja);color:var(--tinta);border:var(--line) solid var(--naranja);
+  transition:transform .2s var(--ease),background .2s,color .2s,border-color .2s;
+}
+.btn:hover{transform:translateY(-2px);background:#FF6E45;border-color:#FF6E45}
+.btn:active{transform:translateY(0)}
+.btn:disabled{
+  cursor:not-allowed;background:transparent;color:var(--tiza-suave);border:var(--line) dashed var(--tiza-linea);
+  transform:none;
+}
+.btn .ico{width:22px;height:22px;stroke-width:2}
+
+/* burbuja de WhatsApp */
+.wsp{padding:0 18px 18px;display:none}
+.wsp.ver{display:block;animation:sube .5s var(--ease) both}
+@keyframes sube{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.wsp.ver{animation:none}}
+.chat{background:#E9E3D6;border-radius:12px;padding:12px 16px 14px 12px;color:#1b1b1b}
+.chat-cab{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:#3a3a3a;margin-bottom:10px;line-height:1.25}
+.chat-cab .avatar{width:28px;height:28px;border-radius:50%;background:var(--cancha);display:grid;place-items:center;flex:none}
+.chat-cab b{display:block;color:#1b1b1b;font-size:.88rem}
+.burbuja{
+  position:relative;margin-left:auto;max-width:92%;background:#D8F6C6;border-radius:10px 0 10px 10px;
+  padding:9px 12px 22px;font-size:.95rem;line-height:1.45;color:#1b1b1b;
+  box-shadow:0 1px 1.5px rgba(0,0,0,.16);
+}
+.burbuja::after{content:"";position:absolute;top:0;right:-8px;border-left:8px solid #D8F6C6;border-bottom:10px solid transparent}
+.burbuja .hora-msj{position:absolute;right:10px;bottom:4px;font-size:.7rem;color:#4d5d4d;display:flex;align-items:center;gap:3px}
+.burbuja .hora-msj svg{width:16px;height:11px;fill:none;stroke:#2F7FC8;stroke-width:1.6}
+.nota{margin-top:10px;font-size:.85rem;color:var(--tiza-suave);display:flex;gap:.5rem;align-items:flex-start}
+.nota .ico{width:18px;height:18px;margin-top:2px}
+
+/* ---------- fotos con duotono ---------- */
+.foto{position:relative;margin:0;background:var(--cancha);overflow:hidden;border-radius:4px}
+.foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(.55) contrast(1.04) brightness(1.04)}
+.foto::after{content:"";position:absolute;inset:0;background:var(--cancha);mix-blend-mode:multiply;opacity:.42;pointer-events:none}
+.foto figcaption{position:absolute;left:0;bottom:0;background:var(--cancha);padding:6px 10px;font-size:.8rem;border-top:var(--line) solid var(--tiza);border-right:var(--line) solid var(--tiza);border-top-right-radius:4px;z-index:1}
+
+/* ---------- primera clase ---------- */
+.primera .contenido{display:grid;gap:clamp(32px,5vw,72px)}
+@media (min-width:900px){.primera .contenido{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}}
+.sec-titulo{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.035em;line-height:.98}
+.sec-intro{margin-top:1rem;max-width:46ch;color:var(--tiza-suave);font-size:1.1rem}
+.primera .foto{margin-top:2rem;aspect-ratio:16/10}
+.linea-tiempo{list-style:none;margin:0;padding:0;position:relative}
+.linea-tiempo::before{content:"";position:absolute;left:4.6rem;top:.6rem;bottom:.6rem;border-left:var(--line) solid var(--tiza)}
+.linea-tiempo li{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:0 1.6rem;padding:0 0 2rem;position:relative}
+.linea-tiempo li:last-child{padding-bottom:0}
+.linea-tiempo li::before{content:"";position:absolute;left:calc(4.6rem - 7px);top:.35rem;width:16px;height:16px;border-radius:50%;background:var(--cancha);border:var(--line) solid var(--tiza)}
+.linea-tiempo time{font-stretch:125%;font-weight:800;font-size:1.05rem;font-variant-numeric:tabular-nums;padding-top:.1rem}
+.linea-tiempo h3{font-size:1.3rem;letter-spacing:-.015em;margin-left:.4rem}
+.linea-tiempo p{margin:.5rem 0 0 .4rem;color:var(--tiza-suave);max-width:52ch}
+.traer{margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--tiza-linea);display:grid;gap:.4rem}
+.traer h3{font-size:1rem;font-stretch:112%}
+@media (max-width:600px){.linea-tiempo h3{font-size:1.15rem;font-stretch:110%}.linea-tiempo::before{left:4.1rem}.linea-tiempo li{grid-template-columns:4.1rem minmax(0,1fr);gap:0 1.2rem}.linea-tiempo li::before{left:calc(4.1rem - 7px)}.linea-tiempo time{font-size:.95rem}}
+.traer p{color:var(--tiza-suave)}
+
+/* ---------- planes (invertido) ---------- */
+.invertida{background:var(--tiza);color:var(--cancha)}
+.invertida :focus-visible{outline-color:var(--cancha)}
+.invertida ::selection{background:var(--cancha);color:var(--tiza)}
+.planes-cab{display:grid;gap:1rem;margin-bottom:clamp(28px,4vw,48px)}
+@media (min-width:900px){.planes-cab{grid-template-columns:1fr 1fr;align-items:end}}
+.planes-cab p{color:#2A3F9E;max-width:44ch;font-size:1.08rem}
+.tabla{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tabla th,.tabla td{text-align:left;padding:18px 16px;vertical-align:middle}
+.tabla thead th{font-size:.85rem;font-weight:600;border-bottom:var(--line) solid var(--cancha);padding-top:0}
+.tabla tbody tr{border-bottom:1px solid rgba(33,64,204,.3)}
+.tabla tbody th{font-stretch:125%;font-weight:850;font-size:1.35rem;letter-spacing:-.015em;line-height:1.1}
+.tabla .precio{font-stretch:125%;font-weight:850;font-size:1.6rem;white-space:nowrap;letter-spacing:-.02em}
+.tabla .precio small{font-stretch:100%;font-weight:500;font-size:.85rem;letter-spacing:0}
+.tabla td.detalle{color:#2A3F9E;max-width:34ch}
+@media (min-width:721px){.tabla td.xclase{max-width:18ch}.tabla td.xclase::first-letter{text-transform:uppercase}}
+.tabla tr.recomendado{background:var(--cancha);color:var(--tiza);border-bottom:0}
+.tabla tr.recomendado th,.tabla tr.recomendado td{padding-top:26px;padding-bottom:26px}
+.tabla tr.recomendado td.detalle{color:var(--tiza-suave)}
+.sello{display:inline-block;margin-top:.5rem;background:var(--naranja);color:var(--tinta);font-stretch:100%;font-weight:800;font-size:.75rem;letter-spacing:.01em;padding:6px 12px;border-radius:999px}
+.planes-pie{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.6rem 2rem;color:#2A3F9E;font-size:.95rem}
+.planes-pie span{display:inline-flex;gap:.45rem;align-items:center}
+@media (max-width:720px){
+  .tabla thead{display:none}
+  .tabla,.tabla tbody,.tabla tr,.tabla th,.tabla td{display:block;width:100%}
+  .tabla tr{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;padding:18px 14px}
+  .tabla th,.tabla td{padding:0;width:auto}
+  .tabla td.detalle{grid-column:1 / -1;max-width:none}
+  .tabla td.xclase{grid-column:1 / -1;font-size:.88rem}
+  .tabla td.xclase::before{content:"Sale por clase: "}
+  .tabla .precio{grid-row:1;grid-column:2;text-align:right;font-size:1.35rem}
+  .tabla tbody th{grid-row:1;grid-column:1;font-size:1.2rem;font-stretch:108%}
+  .tabla tr.recomendado th,.tabla tr.recomendado td{padding:0}
+}
+
+/* ---------- profes ---------- */
+.profes-lista{list-style:none;margin:clamp(32px,5vw,56px) 0 0;padding:0;display:grid;gap:clamp(36px,4vw,40px)}
+@media (min-width:760px){.profes-lista{grid-template-columns:repeat(3,minmax(0,1fr))}.profes-lista li:nth-child(2){margin-top:72px}.profes-lista li:nth-child(3){margin-top:24px}}
+.profes-lista .foto{aspect-ratio:4/5}
+.profes-lista h3{margin-top:1rem;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.03em}
+.profes-lista .ensena{margin-top:.35rem;font-weight:700}
+.profes-lista .bio{margin-top:.5rem;color:var(--tiza-suave);max-width:40ch}
+
+/* ---------- espacio ---------- */
+.espacio .contenido{display:grid;gap:clamp(28px,4vw,56px)}
+@media (min-width:900px){.espacio .contenido{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.fotos-espacio{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fotos-espacio .alta{grid-row:span 2}
+.fotos-espacio .ancha{aspect-ratio:1/1}
+.equipo{list-style:none;margin:1.6rem 0 0;padding:0;columns:1}
+@media (min-width:520px){.equipo{columns:2;column-gap:2rem}}
+.equipo li{break-inside:avoid;padding:.6rem 0;border-bottom:1px solid var(--tiza-linea);display:flex;gap:.6rem;align-items:baseline}
+.equipo li::before{content:"";flex:none;width:9px;height:9px;border:var(--line) solid var(--tiza);border-radius:50%;transform:translateY(-1px)}
+.metros{margin-top:1.2rem;color:var(--tiza-suave);max-width:46ch}
+
+/* ---------- testimonios ---------- */
+.voces .contenido{display:grid;gap:clamp(28px,4vw,48px)}
+@media (min-width:900px){.voces .contenido{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.voz-grande,.voz{margin:0}
+.voz-grande blockquote{margin:0;font-stretch:118%;font-weight:700;font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.18;letter-spacing:-.02em}
+.voz figcaption,.voz-grande figcaption{display:block;margin-top:1rem;color:var(--tiza-suave);font-size:.95rem}
+.voz-grande figcaption b,.voz figcaption b{color:var(--tiza)}
+.voces-chicas{display:grid;gap:0;align-content:start}
+.voz{padding:1.4rem 0;border-top:1px solid var(--tiza-linea)}
+.voz:first-child{border-top:0;padding-top:0}
+.voz blockquote{margin:0;font-size:1.12rem;line-height:1.5}
+.voces .foto{grid-column:1 / -1;aspect-ratio:21/9}
+@media (max-width:700px){.voces .foto{aspect-ratio:3/2}}
+
+/* ---------- dónde ---------- */
+.donde .contenido{display:grid;gap:clamp(32px,5vw,64px)}
+@media (min-width:900px){.donde .contenido{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end}}
+.direccion{font-style:normal}
+.direccion .calle{display:block;font-stretch:125%;font-weight:900;font-size:clamp(2.1rem,7vw,5.6rem);letter-spacing:-.04em;line-height:.92}
+.direccion .barrio{display:block;margin-top:1rem;font-size:1.2rem;font-weight:600}
+.direccion .ref{display:block;margin-top:.6rem;color:var(--tiza-suave);max-width:44ch}
+.horarios{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.horarios caption{text-align:left;font-stretch:125%;font-weight:800;font-size:1.25rem;padding-bottom:.8rem}
+.horarios th,.horarios td{padding:.75rem 0;border-top:1px solid var(--tiza-linea);text-align:left;font-weight:400}
+.horarios td{text-align:right;font-weight:700}
+.horarios tr:last-child th,.horarios tr:last-child td{border-bottom:1px solid var(--tiza-linea)}
+
+/* ---------- FAQ ---------- */
+.faq .contenido{display:grid;gap:clamp(24px,4vw,56px)}
+@media (min-width:900px){.faq .contenido{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.faq details{border-top:var(--line) solid var(--cancha)}
+.faq details:last-child{border-bottom:var(--line) solid var(--cancha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;min-height:56px;font-weight:700;font-size:1.12rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mas{flex:none;width:28px;height:28px;border:var(--line) solid var(--cancha);border-radius:50%;display:grid;place-items:center;transition:transform .3s var(--ease),background .2s,color .2s}
+.faq summary .mas svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.4;fill:none}
+.faq summary:hover .mas{background:var(--cancha);color:var(--tiza)}
+.faq details[open] summary .mas{transform:rotate(45deg)}
+.faq details p{padding:0 2.6rem 1.3rem 0;color:#2A3F9E;max-width:62ch}
+
+/* ---------- cierre ---------- */
+.cierre{text-align:center;overflow:hidden}
+.cierre h2{font-size:clamp(2.2rem,7vw,6rem);letter-spacing:-.04em;line-height:.95;max-width:14ch;margin:0 auto}
+.cierre p{margin:1.2rem auto 0;max-width:40ch;color:var(--tiza-suave);font-size:1.1rem}
+.saque{position:relative;margin-top:2.4rem;padding:52px 0;display:flex;justify-content:center}
+.saque::before{content:"";position:absolute;top:50%;left:-100vw;right:-100vw;border-top:var(--line) solid var(--tiza)}
+.saque::after{content:"";position:absolute;top:50%;left:50%;width:160px;height:160px;margin:-80px 0 0 -80px;border:var(--line) solid var(--tiza);border-radius:50%}
+.cierre .btn{position:relative;z-index:1;width:auto;padding:0 2rem}
+.cierre{padding-bottom:clamp(40px,6vw,72px)}
+
+footer{margin:0 var(--side);border-top:var(--line) solid var(--tiza);padding:28px clamp(18px,5vw,72px) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.88rem;color:var(--tiza-suave)}
+</style>
+</head>
+<body>
+
+<p class="demo">Sitio de demostración · negocio ficticio</p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 19.5l1.3-3.9A8 8 0 1 1 8.6 19z"/><path d="M9 10.5h6M9 13.5h4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-grupo" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5M17.5 14.5a5.5 5.5 0 0 1 3 4.5"/></symbol>
+    <symbol id="i-tarjeta" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+  </defs>
+</svg>
+
+<div class="cancha">
+
+<header class="top">
+  <a class="marca" href="#inicio" aria-label="Suquía Entrenamiento, inicio">
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect x="1.5" y="1.5" width="35" height="35" rx="3" fill="none" stroke="#F5F2EA" stroke-width="2"/><path d="M19 1.5v35" stroke="#F5F2EA" stroke-width="2"/><circle cx="19" cy="19" r="7" fill="#FF5B2E" stroke="#F5F2EA" stroke-width="2"/></svg>
+    <div><b>SUQUÍA</b><span>Entrenamiento</span></div>
+  </a>
+  <nav aria-label="Principal">
+    <a class="link" href="#primera">Primera clase</a>
+    <a class="link" href="#planes">Planes</a>
+    <a class="link" href="#profes">Profes</a>
+    <a class="link" href="#donde">Dónde estamos</a>
+    <a class="btn-chico" href="#grilla">Reservá</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+<section class="franja hero" aria-labelledby="titulo">
+  <svg class="trazos" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path class="dibuja d2" pathLength="1" d="M0 470 A300 530 0 0 1 0 1000"/>
+    <path class="dibuja d3 tenue" pathLength="1" d="M1000 0 V150 A110 150 0 0 1 890 0"/>
+  </svg>
+  <div class="contenido hero-grid">
+    <div class="hero-izq">
+      <h1 id="titulo">Funcional y fuerza en grupos chicos, <em>en Alta Córdoba.</em></h1>
+      <p class="bajada">Clases de una hora con un profe que te mira y te corrige.<span class="mas-texto"> ¿Nunca entrenaste? Mejor: arrancamos desde donde estés. La primera es gratis.</span></p>
+      <p class="datos-hero">
+        <span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Rodríguez Peña al 2300, Alta Córdoba</span>
+        <span><svg class="ico" aria-hidden="true"><use href="#i-grupo"/></svg>Máximo 12 por clase</span>
+        <span><svg class="ico" aria-hidden="true"><use href="#i-reloj"/></svg>Lun a vie 7 a 22 · sáb 9 a 13</span>
+      </p>
+    </div>
+
+    <div class="grilla" id="grilla">
+      <div class="grilla-cab">
+        <h2>La grilla</h2>
+        <p id="semana">Esta semana</p>
+      </div>
+      <div class="dias" role="tablist" aria-label="Días de la semana"></div>
+      <ul class="clases" id="lista-clases" role="radiogroup" aria-label="Clases del día"></ul>
+      <div class="grilla-pie">
+        <p class="elegida" id="elegida" aria-live="polite">Tocá una clase para elegirla.</p>
+        <button class="btn" id="reservar" type="button" disabled>
+          <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+          <span>Reservar clase de prueba gratis</span>
+        </button>
+      </div>
+      <div class="wsp" id="wsp" aria-live="polite">
+          <div class="chat">
+            <div class="chat-cab">
+              <span class="avatar" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 38 38"><circle cx="19" cy="19" r="9" fill="#FF5B2E" stroke="#F5F2EA" stroke-width="3"/></svg></span>
+              <span><b>Suquía Entrenamiento</b>Mensaje para WhatsApp</span>
+            </div>
+            <p class="burbuja"><span id="mensaje"></span><span class="hora-msj"><span id="hora-msj"></span><svg viewBox="0 0 16 11" aria-hidden="true"><path d="M1 6l3 3 6-7M6 8.5l1 .8 6-7"/></svg></span></p>
+          </div>
+          <p class="nota"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg>En tu sitio, este botón abre WhatsApp con este mensaje ya escrito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="franja primera" id="primera" aria-labelledby="t-primera">
+  <div class="contenido">
+    <div>
+      <h2 class="sec-titulo" id="t-primera">Tu primera clase, minuto a minuto</h2>
+      <p class="sec-intro">Nadie te va a hacer quedar en evidencia. Así es una clase de prueba de las 19:00, para que sepas qué esperar antes de venir.</p>
+      <figure class="foto">
+        <img src="img/charla.jpg" width="1400" height="788" loading="lazy" alt="Un profe con una planilla charla con una alumna sentados en el gimnasio antes de entrenar">
+      </figure>
+    </div>
+    <div>
+      <ol class="linea-tiempo">
+        <li><time datetime="18:50">18:50</time><div><h3>Llegás y te presentamos</h3><p>Te mostramos el vestuario, dónde dejar tus cosas y quién es quién. No hace falta experiencia, solo ganas.</p></div></li>
+        <li><time datetime="18:55">18:55</time><div><h3>Cinco minutos de charla</h3><p>Te preguntamos si tenés alguna lesión, si hiciste deporte antes y qué te gustaría lograr. Con eso el profe adapta cada ejercicio.</p></div></li>
+        <li><time datetime="19:00">19:00</time><div><h3>Entrada en calor con el grupo</h3><p>Movilidad y activación suave. Vas a ver que hay gente de todas las edades y de todos los niveles.</p></div></li>
+        <li><time datetime="19:15">19:15</time><div><h3>El bloque principal, a tu medida</h3><p>Hacés lo mismo que el resto, con otra carga o una variante más simple. El profe pasa por tu lugar y te corrige la técnica.</p></div></li>
+        <li><time datetime="20:00">20:00</time><div><h3>Elongás y te vas con un plan</h3><p>Te decimos qué días y qué clases te conviene para arrancar. Si no te convenció, no pasa nada: la prueba no te compromete a nada.</p></div></li>
+      </ol>
+      <div class="traer">
+        <h3>Qué traer</h3>
+        <p>Ropa cómoda, zapatillas, una toalla chica y una botella de agua (tenemos dispenser para recargarla).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="franja invertida" id="planes" aria-labelledby="t-planes">
+  <div class="contenido">
+    <div class="planes-cab">
+      <h2 class="sec-titulo" id="t-planes">Planes y precios</h2>
+      <p>Sin matrícula y sin permanencia. Pagás el mes, venís a las clases que quieras dentro de tu plan y lo cambiás cuando necesites.</p>
+    </div>
+    <table class="tabla">
+      <caption class="sr">Comparación de planes, precios de diciembre de 2026</caption>
+      <thead><tr><th scope="col">Plan</th><th scope="col">Qué incluye</th><th scope="col">Sale por clase</th><th scope="col">Precio</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Clase suelta</th>
+          <td class="detalle">Para venir cuando puedas o sumar una clase extra a tu plan.</td>
+          <td class="xclase num">$8.000</td>
+          <td class="precio">$8.000</td>
+        </tr>
+        <tr>
+          <th scope="row">2 veces por semana</th>
+          <td class="detalle">Ideal para arrancar: dos clases fijas, con días de descanso en el medio.</td>
+          <td class="xclase num">≈ $4.200</td>
+          <td class="precio">$36.000<small> /mes</small></td>
+        </tr>
+        <tr class="recomendado">
+          <th scope="row">3 veces por semana<br><span class="sello">El que más eligen</span></th>
+          <td class="detalle">Donde se empiezan a notar los cambios. Combinás fuerza, funcional y movilidad.</td>
+          <td class="xclase num">≈ $3.500</td>
+          <td class="precio">$46.000<small> /mes</small></td>
+        </tr>
+        <tr>
+          <th scope="row">Pase libre</th>
+          <td class="detalle">Todas las clases de la grilla, cuantas veces quieras, incluido boxeo recreativo.</td>
+          <td class="xclase num">menos de $3.000 si venís 5 veces por semana</td>
+          <td class="precio">$62.000<small> /mes</small></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="planes-pie">
+      <span><svg class="ico" aria-hidden="true"><use href="#i-tarjeta"/></svg>Efectivo, transferencia o Mercado Pago</span>
+      <span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>10% menos pagando 3 meses juntos</span>
+      <span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Si venís con alguien, la prueba es gratis para los dos</span>
+    </p>
+  </div>
+</section>
+
+<section class="franja profes" id="profes" aria-labelledby="t-profes">
+  <div class="contenido">
+    <h2 class="sec-titulo" id="t-profes">Los profes</h2>
+    <p class="sec-intro">Tres profes de educación física que se aprenden tu nombre en la primera clase.</p>
+    <ul class="profes-lista">
+      <li>
+        <figure class="foto"><img src="img/martin.jpg" width="720" height="900" loading="lazy" alt="Martín, profe de funcional, anota en una tablet mientras charla con una alumna" style="object-position:62% 40%"></figure>
+        <h3>Martín</h3>
+        <p class="ensena">Funcional y HIIT</p>
+        <p class="bio">Arma las clases como un circuito: cada uno a su ritmo, todos en el mismo equipo. Fue preparador físico de básquet en un club del barrio.</p>
+      </li>
+      <li>
+        <figure class="foto"><img src="img/flor.jpg" width="800" height="1000" loading="lazy" alt="Flor, profe de fuerza, corrige la postura de un alumno que hace flexiones" style="object-position:30% 40%"></figure>
+        <h3>Flor</h3>
+        <p class="ensena">Fuerza</p>
+        <p class="bio">Te enseña a levantar con buena técnica antes de sumar peso. Se especializa en gente que arranca de cero y en mayores de 50.</p>
+      </li>
+      <li>
+        <figure class="foto"><img src="img/caro.jpg" width="720" height="900" loading="lazy" alt="Caro, profe de movilidad, acompaña desde el piso a un alumno que hace flexiones" style="object-position:70% 50%"></figure>
+        <h3>Caro</h3>
+        <p class="ensena">Movilidad y boxeo recreativo</p>
+        <p class="bio">Viene de la kinesiología deportiva. Sus clases de movilidad son las favoritas de quienes pasan el día sentados.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="franja espacio" id="espacio" aria-labelledby="t-espacio">
+  <div class="contenido">
+    <div class="fotos-espacio">
+      <figure class="foto alta"><img src="img/barras.jpg" width="1000" height="1250" loading="lazy" alt="Barra olímpica con discos apoyada en el rack, con luz natural que entra por los ventanales"><figcaption>Zona de fuerza</figcaption></figure>
+      <figure class="foto ancha"><img src="img/cajones.jpg" width="1400" height="898" loading="lazy" alt="Dos personas saltan sobre cajones de madera frente a un ventanal" style="object-position:40% 50%"></figure>
+      <figure class="foto ancha"><img src="img/clase.jpg" width="1000" height="1250" loading="lazy" alt="Grupo de alumnas entrenando con mancuernas en el salón" style="object-position:50% 70%"></figure>
+    </div>
+    <div>
+      <h2 class="sec-titulo" id="t-espacio">El lugar</h2>
+      <p class="metros">Un galpón reciclado de 180&nbsp;m² con piso de goma, ventanales a la calle y ventilación cruzada. En verano, dos splits y ventiladores de techo.</p>
+      <ul class="equipo">
+        <li>3 racks con barras olímpicas</li>
+        <li>Discos bumper hasta 150&nbsp;kg</li>
+        <li>Kettlebells de 4 a 32&nbsp;kg</li>
+        <li>Mancuernas de 1 a 30&nbsp;kg</li>
+        <li>Cajones de salto y sogas</li>
+        <li>Bolsas de boxeo y guantes para prestar</li>
+        <li>Colchonetas, bandas y rollos</li>
+        <li>Vestuarios con duchas</li>
+        <li>Dispenser de agua fría</li>
+        <li>Bicicletero adentro</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="franja voces" aria-labelledby="t-voces">
+  <h2 class="sr" id="t-voces">Lo que dicen quienes entrenan acá</h2>
+  <div class="contenido">
+    <figure class="voz-grande">
+      <blockquote>“Tengo 63 años y nunca había hecho fuerza. Flor me enseñó desde cero y hoy subo las escaleras de mi edificio sin parar.”</blockquote>
+      <figcaption><b>Graciela, 63</b> · Alta Córdoba</figcaption>
+    </figure>
+    <div class="voces-chicas">
+      <figure class="voz">
+        <blockquote>“Probé tres gimnasios grandes y en ninguno me corregían. Acá, a la segunda semana ya sabía hacer bien una sentadilla.”</blockquote>
+        <figcaption><b>Nicolás, 27</b> · General Bustos</figcaption>
+      </figure>
+      <figure class="voz">
+        <blockquote>“Vengo a las 7, antes de entrar a trabajar. Somos siempre los mismos ocho, ya es como un grupo de amigos.”</blockquote>
+        <figcaption><b>Lucía, 41</b> · Cofico</figcaption>
+      </figure>
+    </div>
+    <figure class="foto"><img src="img/grupo.jpg" width="1400" height="932" loading="lazy" alt="Un grupo de alumnos y profes chocan los cinco al terminar la clase" style="object-position:50% 35%"></figure>
+  </div>
+</section>
+
+<section class="franja donde" id="donde" aria-labelledby="t-donde">
+  <h2 class="sr" id="t-donde">Dónde estamos y horarios</h2>
+  <div class="contenido">
+    <address class="direccion">
+      <span class="calle">Rodríguez Peña al 2300</span>
+      <span class="barrio">Alta Córdoba, Córdoba capital</span>
+      <span class="ref">Portón azul con líneas blancas pintadas. Se estaciona fácil en la cuadra y tenés bicicletero adentro.</span>
+    </address>
+    <table class="horarios">
+      <caption>Horarios</caption>
+      <tbody>
+        <tr><th scope="row">Lunes a viernes</th><td>7:00 a 22:00</td></tr>
+        <tr><th scope="row">Sábados</th><td>9:00 a 13:00</td></tr>
+        <tr><th scope="row">Domingos y feriados</th><td>Cerrado</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="franja invertida faq" aria-labelledby="t-faq">
+  <div class="contenido">
+    <h2 class="sec-titulo" id="t-faq">Lo que nos preguntan siempre</h2>
+    <div>
+      <details>
+        <summary>Nunca entrené. ¿Voy a poder seguir el ritmo?<span class="mas" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <p>Sí. Cada ejercicio tiene una versión más simple y el profe te dice cuál hacer. La mitad de quienes entrenan acá empezaron sin experiencia.</p>
+      </details>
+      <details>
+        <summary>Tengo una lesión o un dolor. ¿Puedo venir?<span class="mas" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <p>Contanos antes de la clase y adaptamos lo que haga falta. Si es algo reciente, te vamos a pedir el visto bueno de tu médico o kinesiólogo.</p>
+      </details>
+      <details>
+        <summary>¿Necesito apto físico?<span class="mas" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <p>Para la clase de prueba, no. Si te quedás, te pedimos un apto médico dentro del primer mes.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si no puedo ir a una clase que reservé?<span class="mas" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></summary>
+        <p>Avisanos por WhatsApp hasta dos horas antes y la recuperás otro día de la misma semana. Así el lugar le queda a otra persona.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="franja cierre" aria-labelledby="t-cierre">
+  <div class="contenido">
+    <h2 id="t-cierre">Vení a probar. La primera es gratis.</h2>
+    <p>Elegí un horario en la grilla y te esperamos. Si te gusta, te quedás; si no, te llevás una buena clase.</p>
+    <div class="saque"><a class="btn" href="#grilla"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>Elegir mi clase</a></div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <span>Suquía Entrenamiento · Rodríguez Peña al 2300, Alta Córdoba</span>
+  <span>Sitio de demostración para gimnasios y estudios. El negocio es ficticio.</span>
+</footer>
+
+<script>
+(function(){
+  var DIAS=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+  var CORTO=["Lun","Mar","Mié","Jue","Vie","Sáb"];
+  var DIA_MSJ=["lunes","martes","miércoles","jueves","viernes","sábado"];
+  var CUPO=12;
+  // [hora, disciplina, profe, ocupados]
+  var G=[
+    [["7:00","Funcional","Martín",8],["8:30","Movilidad","Caro",5],["10:00","Fuerza","Flor",4],["18:00","Fuerza","Flor",10],["19:00","Funcional","Martín",9],["20:00","HIIT","Martín",12],["21:00","Movilidad","Caro",6]],
+    [["7:00","Fuerza","Flor",7],["8:30","Funcional","Martín",6],["18:00","Funcional","Martín",11],["19:00","Funcional","Martín",8],["20:00","Boxeo recreativo","Caro",9],["21:00","Fuerza","Flor",5]],
+    [["7:00","Funcional","Martín",9],["8:30","Movilidad","Caro",4],["10:00","Fuerza","Flor",3],["18:00","Fuerza","Flor",12],["19:00","HIIT","Martín",10],["20:00","Funcional","Martín",7],["21:00","Movilidad","Caro",5]],
+    [["7:00","Fuerza","Flor",8],["8:30","Funcional","Martín",5],["18:00","Funcional","Martín",9],["19:00","Fuerza","Flor",11],["20:00","Boxeo recreativo","Caro",8],["21:00","Movilidad","Caro",4]],
+    [["7:00","Funcional","Martín",7],["8:30","Movilidad","Caro",6],["18:00","HIIT","Martín",10],["19:00","Funcional","Martín",12],["20:00","Fuerza","Flor",6]],
+    [["9:00","Funcional","Martín",10],["10:15","Fuerza","Flor",6],["11:30","Boxeo recreativo","Caro",11]]
+  ];
+
+  var hoy=new Date(), dow=hoy.getDay(); // 0 = domingo
+  var lunes=new Date(hoy); lunes.setHours(12,0,0,0);
+  lunes.setDate(hoy.getDate()+(dow===0?1:1-dow));
+  var inicial=dow===0?0:dow-1;
+  var fechas=DIAS.map(function(_,i){var d=new Date(lunes);d.setDate(lunes.getDate()+i);return d;});
+  document.getElementById("semana").textContent=(dow===0?"Semana que viene":"Semana del "+fechas[0].getDate()+"/"+(fechas[0].getMonth()+1));
+
+  var tabs=document.querySelector(".dias"), lista=document.getElementById("lista-clases");
+  var btn=document.getElementById("reservar"), elegida=document.getElementById("elegida");
+  var wsp=document.getElementById("wsp"), msj=document.getElementById("mensaje");
+  var sel=null;
+  var check='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+  DIAS.forEach(function(nombre,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="dia";b.setAttribute("role","tab");b.id="tab-"+i;
+    b.setAttribute("aria-controls","lista-clases");
+    b.setAttribute("aria-label",nombre+" "+fechas[i].getDate()+(i===inicial&&dow!==0?", hoy":""));
+    b.innerHTML="<b>"+CORTO[i]+"</b><small class='num'>"+fechas[i].getDate()+"</small>"+(i===inicial&&dow!==0?"<span class='hoy'></span>":"");
+    b.addEventListener("click",function(){elegirDia(i,true)});
+    b.addEventListener("keydown",function(e){
+      var n=null;
+      if(e.key==="ArrowRight")n=(i+1)%6; else if(e.key==="ArrowLeft")n=(i+5)%6;
+      else if(e.key==="Home")n=0; else if(e.key==="End")n=5;
+      if(n!==null){e.preventDefault();elegirDia(n,true);tabs.children[n].focus();}
+    });
+    tabs.appendChild(b);
+  });
+
+  function elegirDia(i,animar){
+    Array.prototype.forEach.call(tabs.children,function(t,k){
+      t.setAttribute("aria-selected",k===i?"true":"false");t.tabIndex=k===i?0:-1;
+    });
+    lista.setAttribute("aria-label","Clases del "+DIA_MSJ[i]);
+    lista.innerHTML="";
+    G[i].forEach(function(c,k){
+      var libres=CUPO-c[3], lleno=libres<=0;
+      var li=document.createElement("li");
+      var b=document.createElement("button");
+      b.type="button";b.className="clase";b.setAttribute("role","radio");
+      b.setAttribute("aria-checked","false");
+      if(lleno)b.setAttribute("aria-disabled","true");
+      var txtL=lleno?"Completa":(libres===1?"Último lugar":(libres<=2?"Últimos "+libres:libres+" lugares"));
+      b.innerHTML="<span class='hora'>"+c[0]+"</span><span class='que'><b>"+c[1]+"</b><span>con "+c[2]+"</span></span><span class='lugares"+(libres<=2&&!lleno?" pocos":"")+"'>"+txtL+"</span><span class='marca-sel' aria-hidden='true'>"+check+"</span>";
+      b.setAttribute("aria-label",c[0]+", "+c[1]+" con "+c[2]+". "+txtL+".");
+      b.addEventListener("click",function(){ if(!lleno) elegirClase(i,k,b); });
+      li.appendChild(b);lista.appendChild(li);
+    });
+    if(animar){lista.classList.remove("entra");void lista.offsetWidth;lista.classList.add("entra");}
+    sel=null;
+    // Preselecciona la próxima clase con lugar (hoy: la próxima por horario).
+    var bs=lista.querySelectorAll(".clase"), elegir=-1, primera=-1;
+    var ahora=new Date(), min=ahora.getHours()*60+ahora.getMinutes(), esHoy=(dow!==0&&i===inicial);
+    G[i].forEach(function(c,k){
+      if(CUPO-c[3]<=0)return;
+      if(primera<0)primera=k;
+      var hm=c[0].split(":"), t=(+hm[0])*60+(+hm[1]);
+      if(elegir<0&&(!esHoy||t>min))elegir=k;
+    });
+    if(elegir<0)elegir=primera;
+    if(elegir>=0){elegirClase(i,elegir,bs[elegir]);}else{actualizar();}
+  }
+
+  function elegirClase(d,k,b){
+    if(sel&&sel.d===d&&sel.k===k&&b.getAttribute("aria-checked")==="true"){
+      b.setAttribute("aria-checked","false");sel=null;actualizar();return;
+    }
+    Array.prototype.forEach.call(lista.querySelectorAll(".clase"),function(x){x.setAttribute("aria-checked","false")});
+    b.setAttribute("aria-checked","true");
+    sel={d:d,k:k};actualizar();
+  }
+
+  lista.addEventListener("keydown",function(e){
+    if(["ArrowDown","ArrowUp"].indexOf(e.key)<0)return;
+    var bs=Array.prototype.slice.call(lista.querySelectorAll(".clase"));
+    var i=bs.indexOf(document.activeElement); if(i<0)return;
+    e.preventDefault();
+    bs[(i+(e.key==="ArrowDown"?1:bs.length-1))%bs.length].focus();
+  });
+
+  function actualizar(){
+    wsp.classList.remove("ver");
+    if(!sel){
+      btn.disabled=true;
+      elegida.textContent="Tocá una clase para elegirla.";
+      return;
+    }
+    var c=G[sel.d][sel.k];
+    btn.disabled=false;
+    elegida.innerHTML="Elegiste <b>"+c[1]+"</b>, "+DIA_MSJ[sel.d]+" "+fechas[sel.d].getDate()+" a las "+c[0]+" con "+c[2]+".";
+  }
+
+  btn.addEventListener("click",function(){
+    if(!sel)return;
+    var c=G[sel.d][sel.k];
+    msj.textContent="¡Hola! Quiero probar la clase de "+c[1]+" del "+DIA_MSJ[sel.d]+" "+fechas[sel.d].getDate()+" a las "+c[0]+" con "+c[2]+". Es mi primera vez, ¿tengo que llevar algo?";
+    var a=new Date();
+    document.getElementById("hora-msj").textContent=a.getHours()+":"+String(a.getMinutes()).padStart(2,"0");
+    wsp.classList.add("ver");
+    var r=wsp.getBoundingClientRect();
+    if(r.bottom>window.innerHeight){wsp.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"});}
+  });
+
+  elegirDia(inicial,false);
+
+  // Solo para capturas de revisión: index.html?demo=1 deja una clase elegida y el mensaje a la vista.
+  if(/[?&]demo=1/.test(location.search)){
+    var libres=lista.querySelectorAll(".clase:not([aria-disabled])");
+    var objetivo=libres[3]||libres[0];
+    if(objetivo.getAttribute("aria-checked")!=="true")objetivo.click();
+    btn.click();
+  }
+})();
+</script>
+</body>
+</html>
