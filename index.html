@@ -3,176 +3,229 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ejemplos de páginas web para negocios de Córdoba</title>
-<meta name="description" content="Tres páginas de ejemplo para negocios locales: un consultorio, un centro de estética y un gimnasio. Probalas desde el celular.">
+<title>Alejo · Páginas web para negocios de Córdoba</title>
+<meta name="description" content="Páginas web y automatizaciones para negocios de Córdoba. Tres ejemplos para probar desde el celular.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Ejemplos de páginas web para negocios de Córdoba">
-<meta property="og:description" content="Tres páginas de ejemplo: consultorio, estética y gimnasio. Probalas desde el celular.">
+<meta property="og:title" content="Alejo · Páginas web para negocios de Córdoba">
+<meta property="og:description" content="Tres páginas de ejemplo para probar desde el celular: consultorio, estética y gimnasio.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://alejomartineez.github.io/webs-cordoba/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ground: #0d3b2e;
-    --ground-deep: #092a21;
-    --ink: #e9f5c9;
-    --ink-soft: #b9d3a4;
-    --accent: #ffd23f;
-    --line: rgba(233, 245, 201, .28);
-  }
-  * { box-sizing: border-box; }
-  html { background: var(--ground); color-scheme: dark; scrollbar-color: var(--ink-soft) var(--ground-deep); }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: "Archivo", system-ui, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.55;
-    color: var(--ink);
-    background: var(--ground);
-    display: flex;
-    flex-direction: column;
-  }
-  ::selection { background: var(--accent); color: var(--ground-deep); }
-  :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+:root{
+  --ink:#111413; --soft:#525856; --paper:#fff;
+  --petrol:#0E5E5A; --wine:#4a1020; --orange:#FF5A1F;
+  --pad:clamp(1.25rem,5vw,2.5rem);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--paper);scrollbar-color:#8b918f var(--paper);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Host Grotesk",system-ui,sans-serif;font-size:1.0625rem;line-height:1.5;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.work:focus-visible{outline:3px solid #fff;outline-offset:-10px}
+.w-gimnasio:focus-visible{outline-color:#141414}
+img{display:block;max-width:none}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+p,li{text-wrap:pretty}
+a{color:inherit}
+.wrap{width:min(100% - 2*var(--pad),75rem);margin-inline:auto}
 
-  main {
-    width: min(100% - 2.5rem, 68rem);
-    margin-inline: auto;
-    padding-block: clamp(2.5rem, 8vw, 6rem) clamp(2rem, 5vw, 4rem);
-    flex: 1;
-  }
-  h1 {
-    margin: 0;
-    font-size: clamp(2.3rem, 8.2vw, 5.4rem);
-    font-weight: 850;
-    font-stretch: 118%;
-    line-height: .98;
-    letter-spacing: -.03em;
-    text-wrap: balance;
-    max-width: 15ch;
-  }
-  .lede {
-    margin: 1.4rem 0 0;
-    max-width: 46ch;
-    color: var(--ink-soft);
-    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
-  }
+/* top */
+.top{display:flex;justify-content:space-between;align-items:center;padding-block:20px}
+.me{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.25rem;letter-spacing:-.03em;text-decoration:none}
+.ig{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;text-decoration:none}
+.ig svg{width:22px;height:22px}
+.ig span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.ig:hover span{text-decoration-thickness:2.5px}
 
-  .demos {
-    list-style: none;
-    margin: clamp(2.5rem, 7vw, 4.5rem) 0 0;
-    padding: 0;
-    border-top: 1px solid var(--line);
-  }
-  .demos li { border-bottom: 1px solid var(--line); }
-  .demos a {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: .35rem 1.25rem;
-    align-items: center;
-    padding: clamp(1.25rem, 3.2vw, 2rem) 0;
-    color: inherit;
-    text-decoration: none;
-    transition: padding-left .45s cubic-bezier(.16, 1, .3, 1), color .2s;
-  }
-  .demos strong {
-    font-size: clamp(1.55rem, 5vw, 2.9rem);
-    font-weight: 800;
-    font-stretch: 112%;
-    line-height: 1.05;
-    letter-spacing: -.02em;
-  }
-  .demos span {
-    grid-column: 1;
-    color: var(--ink-soft);
-    max-width: 52ch;
-  }
-  .demos svg {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    width: clamp(2rem, 5vw, 3rem);
-    height: auto;
-    transition: transform .45s cubic-bezier(.16, 1, .3, 1);
-  }
-  .demos a:hover, .demos a:focus-visible { color: var(--accent); padding-left: .75rem; }
-  .demos a:hover svg, .demos a:focus-visible svg { transform: translateX(.4rem); }
-  .demos a:hover span, .demos a:focus-visible span { color: var(--ink); }
+/* intro */
+.intro{padding-block:clamp(2.5rem,9vw,6rem) clamp(2.5rem,7vw,4.5rem)}
+h1{font-size:clamp(2.75rem,10.5vw,5.75rem);letter-spacing:-.04em;line-height:.96;max-width:11ch}
+.intro p{margin-top:24px;max-width:34ch;font-size:clamp(1.125rem,2.2vw,1.375rem);line-height:1.4;color:var(--soft)}
 
-  .how {
-    margin-top: clamp(2.5rem, 7vw, 4.5rem);
-    display: grid;
-    gap: 1.25rem 3rem;
-    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  }
-  .how h2 {
-    margin: 0;
-    font-size: clamp(1.4rem, 3.4vw, 2rem);
-    font-weight: 800;
-    font-stretch: 112%;
-    line-height: 1.1;
-    letter-spacing: -.02em;
-    text-wrap: balance;
-  }
-  .how p { margin: 0; color: var(--ink-soft); max-width: 50ch; }
-  .how p + p { margin-top: .8rem; }
-  .how b { color: var(--ink); font-weight: 650; }
+/* work panels: each one in the colour of its demo */
+.work{display:block;position:relative;overflow:hidden;text-decoration:none}
+.work .wrap{padding-top:clamp(3rem,8vw,6rem)}
+.work h2{font-size:clamp(2rem,6.4vw,3.5rem)}
+.work p{margin-top:12px;max-width:30ch;font-size:1.125rem;line-height:1.4}
+.go{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding-bottom:4px;border-bottom:2px solid currentColor;font-weight:600}
+.go svg{width:28px;height:14px;transition:transform .45s var(--ease)}
+.work:hover .go svg,.work:focus-visible .go svg{transform:translateX(6px)}
+.vis{position:relative;margin-top:40px}
+.vis>*{position:absolute}
+.shot{height:auto;border-radius:10px;box-shadow:0 28px 56px -20px rgba(0,0,0,.55),0 2px 6px rgba(0,0,0,.2)}
+.phone{border:6px solid #0b0c0c;border-radius:clamp(20px,6vw,34px);overflow:hidden;background:#0b0c0c;box-shadow:0 32px 64px -24px rgba(0,0,0,.65),0 2px 8px rgba(0,0,0,.25)}
+.phone img{width:100%;height:auto}
 
-  footer {
-    background: var(--ground-deep);
-    color: var(--ink-soft);
-    font-size: .9375rem;
+.w-dental{background:var(--petrol);color:#fff}
+.w-dental p{color:#d3e8e5}
+.w-dental .vis{aspect-ratio:10/9.2}
+.w-dental .shot{left:37%;top:0;width:150%}
+.w-dental .phone{left:0;top:15%;width:46%}
+
+.w-estetica{background:var(--wine);color:#f8e7e9}
+.w-estetica p{color:#e6c1c7}
+.w-estetica .vis{aspect-ratio:1/1.04}
+.w-estetica .phone{left:1%;top:0;width:47%}
+.w-estetica .phone+.phone{left:52%;top:13%}
+
+.w-gimnasio{background:var(--orange);color:#141414}
+.w-gimnasio .vis{aspect-ratio:10/8.6}
+.w-gimnasio .shot{left:0;top:0;width:100%}
+.w-gimnasio .phone{right:5%;top:22%;width:38%}
+
+/* offer + about */
+.about{padding-block:clamp(4rem,11vw,8rem) clamp(3.5rem,9vw,6rem)}
+.about h2{font-size:clamp(2.25rem,7.4vw,4.5rem);letter-spacing:-.04em;max-width:12ch}
+.about .lead{margin-top:20px;max-width:36ch;font-size:clamp(1.125rem,2vw,1.3125rem);line-height:1.45;color:var(--soft)}
+.who{margin-top:56px;max-width:30rem}
+.who h3{font-size:1.5rem;letter-spacing:-.025em;line-height:1.15}
+.who p{margin-top:12px;color:var(--soft)}
+.who .also{margin-top:28px;color:var(--ink);font-weight:600}
+.who ul{margin-top:12px;padding:0;list-style:none}
+.who li{margin-top:8px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;padding-block:clamp(3.5rem,9vw,6rem) 32px}
+.contact h2{font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-.025em;font-weight:500}
+.handle{display:inline-block;margin-top:12px;font-size:clamp(2rem,8.8vw,6rem);font-weight:600;letter-spacing:-.04em;line-height:1;text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.14em;text-decoration-color:var(--orange)}
+.handle:hover{color:var(--orange)}
+.contact p{margin-top:28px;max-width:38ch;color:#c7cdcb}
+.fine{margin-top:clamp(3.5rem,9vw,6rem);padding-top:20px;border-top:1px solid #383d3b;font-size:.9375rem;line-height:1.45;color:#aeb5b2;max-width:none}
+.contact .fine{max-width:60ch}
+
+@media (min-width:900px){
+  .intro{display:grid;grid-template-columns:8fr 4fr;gap:48px;align-items:end}
+  .intro p{margin-top:0;padding-bottom:.5em}
+  .w-dental .wrap{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:center}
+  .w-dental .txt{padding-bottom:0}
+  .w-dental .vis{margin-top:0;aspect-ratio:8/5.5}
+  .w-dental .shot{left:17%;width:112%}
+  .w-dental .phone{left:-5%;top:20%;width:27%}
+
+  .w-estetica .wrap{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+  .w-estetica .txt{order:2;padding-bottom:96px}
+  .w-estetica .vis{margin-top:0;aspect-ratio:1/.92}
+  .w-estetica .phone{left:8%;width:38%}
+  .w-estetica .phone+.phone{left:52%;top:14%}
+
+  .w-gimnasio .txt{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+  .w-gimnasio .txt p{margin-top:0}
+  .w-gimnasio .vis{margin-top:56px;aspect-ratio:2.3/1}
+  .w-gimnasio .shot{width:80%}
+  .w-gimnasio .phone{right:0;top:24%;width:17%}
+
+  .about .wrap{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+  .who{margin-top:12px}
+}
+
+@media (min-width:900px) and (max-width:1199px){.w-dental h2{font-size:clamp(2rem,4.2vw,3.5rem)}}
+
+/* one motion moment: the phones rise into place as each panel enters */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .phone{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 42%}
+    .w-estetica .phone+.phone{animation-range:entry 8% cover 50%}
+    @keyframes rise{from{transform:translateY(72px)}to{transform:none}}
   }
-  footer p {
-    width: min(100% - 2.5rem, 68rem);
-    margin: 0 auto;
-    padding: 1.25rem 0;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .demos a, .demos svg { transition: none; }
-  }
+}
+@media (prefers-reduced-motion:reduce){.go svg{transition:none}}
 </style>
 </head>
 <body>
-<main>
-  <h1>Así puede verse tu negocio en internet.</h1>
-  <p class="lede">Tres páginas de ejemplo, hechas para negocios de Córdoba. Abrilas desde el celular y probá pedir un turno o reservar una clase: así lo haría tu cliente.</p>
+<header class="top wrap">
+  <a class="me" href="#inicio">Alejo</a>
+  <a class="ig" href="https://www.instagram.com/alejomartineez_/" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg>
+    <span>@alejomartineez_</span>
+  </a>
+</header>
 
-  <ul class="demos">
-    <li>
-      <a href="./dental/">
-        <strong>Consultorio odontológico</strong>
-        <span>El paciente elige tratamiento, día y horario, y el pedido te llega por WhatsApp ya escrito.</span>
-        <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h43M35 3l10 9-10 9"/></svg>
-      </a>
-    </li>
-    <li>
-      <a href="./estetica/">
-        <strong>Centro de estética</strong>
-        <span>Una carta de tratamientos con precios: la clienta arma su sesión y reserva en un toque.</span>
-        <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h43M35 3l10 9-10 9"/></svg>
-      </a>
-    </li>
-    <li>
-      <a href="./gimnasio/">
-        <strong>Gimnasio y entrenamiento</strong>
-        <span>La grilla de clases de la semana, con cupos, y la clase de prueba a un toque de distancia.</span>
-        <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h43M35 3l10 9-10 9"/></svg>
-      </a>
-    </li>
-  </ul>
+<main id="inicio">
+  <section class="intro wrap">
+    <h1>Páginas web para negocios de Córdoba.</h1>
+    <p>Tres ejemplos para abrir desde el celular. Probá reservar como lo haría tu cliente.</p>
+  </section>
 
-  <section class="how">
-    <h2>Primero la ves, después decidís.</h2>
-    <div>
-      <p>Armo una versión con el nombre, las fotos y los precios de tu negocio, <b>sin costo y sin compromiso</b>. Si te gusta, la publicamos con tu dominio. Si no, no pasa nada.</p>
-      <p>Para pedir la tuya, respondé el mail en el que te llegó este enlace.</p>
+  <a class="work w-dental" href="./dental/" aria-labelledby="w1">
+    <div class="wrap">
+      <div class="txt">
+        <h2 id="w1">Consultorio odontológico</h2>
+        <p>El paciente elige tratamiento, día y horario. El pedido te llega por WhatsApp ya escrito.</p>
+        <span class="go">Abrir el ejemplo <svg viewBox="0 0 28 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h25M20 1l6 6-6 6"/></svg></span>
+      </div>
+      <div class="vis">
+        <img class="shot" src="img/d-dental.webp" width="1440" height="900" alt="La página de ejemplo del consultorio, en computadora y en celular.">
+        <span class="phone"><img src="img/m2-dental.webp" width="600" height="1298" alt=""></span>
+      </div>
+    </div>
+  </a>
+
+  <a class="work w-estetica" href="./estetica/" aria-labelledby="w2">
+    <div class="wrap">
+      <div class="txt">
+        <h2 id="w2">Centro de estética</h2>
+        <p>Una carta con precios. La clienta arma su sesión y reserva.</p>
+        <span class="go">Abrir el ejemplo <svg viewBox="0 0 28 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h25M20 1l6 6-6 6"/></svg></span>
+      </div>
+      <div class="vis">
+        <span class="phone"><img src="img/m-estetica.webp" width="600" height="1298" loading="lazy" alt="La página de ejemplo del centro de estética en un celular: la portada y el mensaje de reserva."></span>
+        <span class="phone"><img src="img/m2-estetica.webp" width="600" height="1298" loading="lazy" alt=""></span>
+      </div>
+    </div>
+  </a>
+
+  <a class="work w-gimnasio" href="./gimnasio/" aria-labelledby="w3">
+    <div class="wrap">
+      <div class="txt">
+        <h2 id="w3">Gimnasio y entrenamiento</h2>
+        <div>
+          <p>La grilla de la semana con cupos, y la clase de prueba a un toque.</p>
+          <span class="go">Abrir el ejemplo <svg viewBox="0 0 28 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 7h25M20 1l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="vis">
+        <img class="shot" src="img/d-gimnasio.webp" width="1440" height="900" loading="lazy" alt="La página de ejemplo del gimnasio, en computadora y en celular.">
+        <span class="phone"><img src="img/m2-gimnasio.webp" width="600" height="1298" loading="lazy" alt=""></span>
+      </div>
+    </div>
+  </a>
+
+  <section class="about">
+    <div class="wrap">
+      <div>
+        <h2>Primero la ves, después decidís.</h2>
+        <p class="lead">Armo una primera versión con el nombre, las fotos y los precios de tu negocio, sin cargo. Si te gusta, te paso el precio y la publicamos con tu dominio.</p>
+      </div>
+      <div class="who">
+        <h3>Soy Alejo, de Córdoba.</h3>
+        <p>Trabajo en una empresa de cartelería digital, donde hago webs, videos para redes y automatizaciones para comercios.</p>
+        <p class="also">También te puedo armar:</p>
+        <ul>
+          <li>Turnos y pedidos que llegan ordenados por WhatsApp.</li>
+          <li>Una planilla donde cambiás los precios y la página se actualiza sola.</li>
+          <li>Un menú o catálogo que se abre con un QR.</li>
+          <li>Videos cortos para tus redes.</li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
-<footer>
-  <p>Los tres negocios de los ejemplos son ficticios: sus nombres, precios y opiniones están inventados para mostrar cómo funciona cada página.</p>
+
+<footer class="contact">
+  <div class="wrap">
+    <h2>Escribime por Instagram</h2>
+    <a class="handle" href="https://www.instagram.com/alejomartineez_/" rel="noopener">@alejomartineez_</a>
+    <p>Si te llegó este enlace por mail, también podés responder ese mail.</p>
+    <p class="fine">Los tres negocios de los ejemplos son ficticios: sus nombres, precios y opiniones están inventados para mostrar cómo funciona cada página.</p>
+  </div>
 </footer>
 </body>
 </html>
